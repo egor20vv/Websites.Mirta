@@ -1,0 +1,61 @@
+/* Root */
+:root {
+	/* Color */
+	--color-1: white;
+	
+	--color-background: black;
+
+	/* Size */
+	--size-h1: 126px;
+	--size-h2: 64px;
+	--size-h3: 32px;
+
+	--size-text: 18px;
+
+	--size-button: 20px;
+
+	/* Section */
+	--vertical-section-padding: 40px;
+}
+
+/* General styles */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: var(--color-background);
+}
+
+.text-h1 {
+	font-size: var(--size-h1);
+	font-weight: 900;
+	line-height: 300px;
+}
+
+.text-h2 {
+	font-size: var(--size-h2);
+	font-weight: 900;
+	line-height: 96px;
+}
+
+.text-h3 {
+	font-size: var(--size-h3);
+	font-weight: 900;
+	line-height: 48px;
+}
+
+section {
+	position: relative;
+	overflow: hidden;
+}
+
+.section-space {
+	padding: var(--vertical-section-padding) 0;
+	display: block;
+}
+

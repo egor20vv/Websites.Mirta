@@ -1,0 +1,13 @@
+<?php
+
+require_once 'frontend/template/page_generator.php';
+require_once 'assets/texts/text_assembly.php';
+
+get_head();
+?>
+
+<!-- Main -->
+<?php require_once 'frontend/sections/main_section/index.php'; ?>
+
+
+<?php get_footer() ?>
