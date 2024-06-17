@@ -6,6 +6,8 @@
 <link href="https://fonts.cdnfonts.com/css/muli" rel="stylesheet">
 <link href="https://fonts.cdnfonts.com/css/khula" rel="stylesheet">
 
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
 <!-- JQuery -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.2/jquery.validate.min.js"></script>
