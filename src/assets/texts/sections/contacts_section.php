@@ -66,25 +66,25 @@ $contact_form_text = [
 ];
 
 $contacts_texts = [
-    [
-        "name" => "Email",
-        "is_ref" => true,
-        "ref" => "mailto:poufafretreupo-5884@yopmail.com",
-        "value" => "poufafretreupo-5884@yopmail.com",
-        "svg" => ""
-    ],
-    [
-        "name" => "Телефон",
-        "is_ref" => true,
-        "ref" => "tel:+97147809538",
-        "value" => "+9 (714) 780-95-38",
-        "svg" => ""
-    ],
-    [
-        "name" => "Адрес",
-        "is_ref" => false,
-        "ref" => "",
-        "value" => "Abu Dhabi, Po Box 47378 ",
-        "svg" => ""
-    ],   
-]
+  [
+      "name" => "Email",
+      "is_ref" => true,
+      "ref" => "mailto:poufafretreupo-5884@yopmail.com",
+      "value" => "poufafretreupo-5884@yopmail.com",
+      "svg" => ""
+  ],
+  [
+      "name" => "Телефон",
+      "is_ref" => true,
+      "ref" => "tel:+97147809538",
+      "value" => "+9 (714) 780-95-38",
+      "svg" => ""
+  ],
+  [
+      "name" => "Адрес",
+      "is_ref" => false,
+      "ref" => "",
+      "value" => "Abu Dhabi, Po Box 47378 ",
+      "svg" => ""
+  ],   
+];
