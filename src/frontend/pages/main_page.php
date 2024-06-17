@@ -12,4 +12,7 @@ get_head();
 <!-- Reviews -->
 <?php require_once 'frontend/sections/reviews_section/index.php'; ?>
 
+<!-- Garantee -->
+<?php require_once 'frontend/sections/garantee_section/index.php'; ?>
+
 <?php get_footer() ?>

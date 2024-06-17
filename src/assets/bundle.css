@@ -207,4 +207,56 @@ button:hover {
 /*!*************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/garantee_section/style.css ***!
   \*************************************************************************************************/
+.garantee_block__wrapper {
+	height: 250px;
+	position: relative;
+}
+
+.garantee_info__wrapper {
+	height: 190px;
+	width: 60%;
+	border-radius: 30px;
+	background-color: var(--color-background);
+}
+
+.garantee_image__wrapper {
+	position: absolute;
+	right: 0;
+	z-index: -1;
+}
+
+.garantee_image__wrapper img {
+	border-radius: 30px;
+}
+
+.garantee_section_lead__wrapper {
+	justify-content: end;
+}
+
+.garantee_section_text__wrapper {
+	width: 650px;
+	text-align: end;
+}
+
+@media (max-width: 1399px) {
+	.garantee_info__wrapper {
+		width: 70%;
+	}
+}
+
+@media (max-width: 1199px) {
+	.garantee_info__wrapper {
+		width: 80%;
+	}
+}
+
+@media (max-width: 992px) {
+	.garantee_info__wrapper {
+		width: 90%;
+	}
+
+	.garantee_image__wrapper img {
+		width: 100%;
+	}
+}
 
