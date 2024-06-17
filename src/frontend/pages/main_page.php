@@ -15,4 +15,7 @@ get_head();
 <!-- Garantee -->
 <?php require_once 'frontend/sections/garantee_section/index.php'; ?>
 
+<!-- Contact -->
+<?php require_once 'frontend/sections/contacts_section/index.php'; ?>
+
 <?php get_footer() ?>

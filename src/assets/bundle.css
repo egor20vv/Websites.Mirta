@@ -203,6 +203,9 @@ button:hover {
 /*!*************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/contacts_section/style.css ***!
   \*************************************************************************************************/
+.contacts_section {
+	background-color: var(--color-background-footer);
+}
 
 /*!*************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/garantee_section/style.css ***!
