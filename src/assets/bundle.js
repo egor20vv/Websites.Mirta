@@ -16,7 +16,7 @@
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
-eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _frontend_general_general_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../frontend/general/general.css */ \"../frontend/general/general.css\");\n/* harmony import */ var _frontend_sections_main_section_style_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../frontend/sections/main_section/style.css */ \"../frontend/sections/main_section/style.css\");\n/* harmony import */ var _frontend_general_general_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../frontend/general/general.js */ \"../frontend/general/general.js\");\n/* harmony import */ var _frontend_general_general_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_frontend_general_general_js__WEBPACK_IMPORTED_MODULE_2__);\n/* harmony import */ var _frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../frontend/general/send_form.js */ \"../frontend/general/send_form.js\");\n/* harmony import */ var _frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_3__);\n/* harmony import */ var _frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../frontend/sections/main_section/script.js */ \"../frontend/sections/main_section/script.js\");\n/* harmony import */ var _frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_4__);\n// Css\n\n\n\n// Js\n\n\n\n\n//# sourceURL=webpack://src/./index.js?");
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _frontend_general_general_css__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../frontend/general/general.css */ \"../frontend/general/general.css\");\n/* harmony import */ var _frontend_sections_main_section_style_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../frontend/sections/main_section/style.css */ \"../frontend/sections/main_section/style.css\");\n/* harmony import */ var _frontend_sections_cases_section_style_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../frontend/sections/cases_section/style.css */ \"../frontend/sections/cases_section/style.css\");\n/* harmony import */ var _frontend_sections_reviews_section_style_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../frontend/sections/reviews_section/style.css */ \"../frontend/sections/reviews_section/style.css\");\n/* harmony import */ var _frontend_sections_contacts_section_style_css__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ../frontend/sections/contacts_section/style.css */ \"../frontend/sections/contacts_section/style.css\");\n/* harmony import */ var _frontend_sections_garantee_section_style_css__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ../frontend/sections/garantee_section/style.css */ \"../frontend/sections/garantee_section/style.css\");\n/* harmony import */ var _frontend_general_general_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ../frontend/general/general.js */ \"../frontend/general/general.js\");\n/* harmony import */ var _frontend_general_general_js__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(_frontend_general_general_js__WEBPACK_IMPORTED_MODULE_6__);\n/* harmony import */ var _frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ../frontend/general/send_form.js */ \"../frontend/general/send_form.js\");\n/* harmony import */ var _frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(_frontend_general_send_form_js__WEBPACK_IMPORTED_MODULE_7__);\n/* harmony import */ var _frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ../frontend/sections/main_section/script.js */ \"../frontend/sections/main_section/script.js\");\n/* harmony import */ var _frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_8___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_main_section_script_js__WEBPACK_IMPORTED_MODULE_8__);\n/* harmony import */ var _frontend_sections_cases_section_script_js__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ../frontend/sections/cases_section/script.js */ \"../frontend/sections/cases_section/script.js\");\n/* harmony import */ var _frontend_sections_cases_section_script_js__WEBPACK_IMPORTED_MODULE_9___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_cases_section_script_js__WEBPACK_IMPORTED_MODULE_9__);\n/* harmony import */ var _frontend_sections_reviews_section_script_js__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ../frontend/sections/reviews_section/script.js */ \"../frontend/sections/reviews_section/script.js\");\n/* harmony import */ var _frontend_sections_reviews_section_script_js__WEBPACK_IMPORTED_MODULE_10___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_reviews_section_script_js__WEBPACK_IMPORTED_MODULE_10__);\n/* harmony import */ var _frontend_sections_contacts_section_script_js__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ../frontend/sections/contacts_section/script.js */ \"../frontend/sections/contacts_section/script.js\");\n/* harmony import */ var _frontend_sections_contacts_section_script_js__WEBPACK_IMPORTED_MODULE_11___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_contacts_section_script_js__WEBPACK_IMPORTED_MODULE_11__);\n/* harmony import */ var _frontend_sections_garantee_section_script_js__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ../frontend/sections/garantee_section/script.js */ \"../frontend/sections/garantee_section/script.js\");\n/* harmony import */ var _frontend_sections_garantee_section_script_js__WEBPACK_IMPORTED_MODULE_12___default = /*#__PURE__*/__webpack_require__.n(_frontend_sections_garantee_section_script_js__WEBPACK_IMPORTED_MODULE_12__);\n// Css\n\n\n\n\n\n\n\n// Js\n\n\n\n\n\n\n\n\n//# sourceURL=webpack://src/./index.js?");
 
 /***/ }),
 
@@ -40,13 +40,53 @@ eval("function _callSuper(t, o, e) { return o = _getPrototypeOf(o), _possibleCon
 
 /***/ }),
 
+/***/ "../frontend/sections/cases_section/script.js":
+/*!****************************************************!*\
+  !*** ../frontend/sections/cases_section/script.js ***!
+  \****************************************************/
+/***/ (() => {
+
+eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/sections/cases_section/script.js?");
+
+/***/ }),
+
+/***/ "../frontend/sections/contacts_section/script.js":
+/*!*******************************************************!*\
+  !*** ../frontend/sections/contacts_section/script.js ***!
+  \*******************************************************/
+/***/ (() => {
+
+eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/sections/contacts_section/script.js?");
+
+/***/ }),
+
+/***/ "../frontend/sections/garantee_section/script.js":
+/*!*******************************************************!*\
+  !*** ../frontend/sections/garantee_section/script.js ***!
+  \*******************************************************/
+/***/ (() => {
+
+eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/sections/garantee_section/script.js?");
+
+/***/ }),
+
 /***/ "../frontend/sections/main_section/script.js":
 /*!***************************************************!*\
   !*** ../frontend/sections/main_section/script.js ***!
   \***************************************************/
 /***/ (() => {
 
-eval("$(document).ready(function () {\n  console.log('Main JS logic is working');\n});\n\n//# sourceURL=webpack://src/../frontend/sections/main_section/script.js?");
+eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/sections/main_section/script.js?");
+
+/***/ }),
+
+/***/ "../frontend/sections/reviews_section/script.js":
+/*!******************************************************!*\
+  !*** ../frontend/sections/reviews_section/script.js ***!
+  \******************************************************/
+/***/ (() => {
+
+eval("$(document).ready(function () {\n  var swiper = new Swiper('.reviewSwiper', {\n    slidesPerView: 1,\n    spaceBetween: 10,\n    loop: true,\n    pagination: {\n      el: '.review_swiper__pagination'\n    },\n    autoplay: {\n      delay: 8500,\n      disableOnInteraction: false\n    },\n    breakpoints: {\n      768: {\n        slidesPerView: 2,\n        spaceBetween: 30\n      }\n    }\n  });\n});\n\n//# sourceURL=webpack://src/../frontend/sections/reviews_section/script.js?");
 
 /***/ }),
 
@@ -61,6 +101,39 @@ eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extr
 
 /***/ }),
 
+/***/ "../frontend/sections/cases_section/style.css":
+/*!****************************************************!*\
+  !*** ../frontend/sections/cases_section/style.css ***!
+  \****************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extract-plugin\n\n\n//# sourceURL=webpack://src/../frontend/sections/cases_section/style.css?");
+
+/***/ }),
+
+/***/ "../frontend/sections/contacts_section/style.css":
+/*!*******************************************************!*\
+  !*** ../frontend/sections/contacts_section/style.css ***!
+  \*******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extract-plugin\n\n\n//# sourceURL=webpack://src/../frontend/sections/contacts_section/style.css?");
+
+/***/ }),
+
+/***/ "../frontend/sections/garantee_section/style.css":
+/*!*******************************************************!*\
+  !*** ../frontend/sections/garantee_section/style.css ***!
+  \*******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extract-plugin\n\n\n//# sourceURL=webpack://src/../frontend/sections/garantee_section/style.css?");
+
+/***/ }),
+
 /***/ "../frontend/sections/main_section/style.css":
 /*!***************************************************!*\
   !*** ../frontend/sections/main_section/style.css ***!
@@ -69,6 +142,17 @@ eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extr
 
 "use strict";
 eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extract-plugin\n\n\n//# sourceURL=webpack://src/../frontend/sections/main_section/style.css?");
+
+/***/ }),
+
+/***/ "../frontend/sections/reviews_section/style.css":
+/*!******************************************************!*\
+  !*** ../frontend/sections/reviews_section/style.css ***!
+  \******************************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n// extracted by mini-css-extract-plugin\n\n\n//# sourceURL=webpack://src/../frontend/sections/reviews_section/style.css?");
 
 /***/ })
 
