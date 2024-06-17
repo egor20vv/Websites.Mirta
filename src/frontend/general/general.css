@@ -1,9 +1,26 @@
 /* Root */
 :root {
-	/* Color */
-	--color-1: white;
-	
-	--color-background: black;
+	/* Colors */
+	--color-1: #ffffff;
+	--color-2: #000000;
+	--color-error: #a34343;
+
+	/* Backgrounds */
+	--color-background: #f1f0ec;
+	--color-background-review: #ffffff;
+	--color-background-footer: #ba9572;
+
+	/* Border */
+	--color-border: #74615c;
+
+	/* Buttons */
+	--color-button: #f1f0ec;
+	--color-button-hover: #74615c;
+	--color-button-footer: transparent;
+
+	/* Dividers */
+	--color-divider-main: #ffffff;
+	--color-divider-content: #74615c;
 
 	/* Size */
 	--size-h1: 126px;
@@ -58,4 +75,3 @@ section {
 	padding: var(--vertical-section-padding) 0;
 	display: block;
 }
-
