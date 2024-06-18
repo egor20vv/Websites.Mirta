@@ -14,15 +14,18 @@
         <div class="reviews_section_review__wrapper">
           <div class="swiper reviewSwiper">
 
-            <div class="swiper-wrapper review_swiper__wrapper my-5">
+            <div class="swiper-wrapper review_swiper__wrapper my-5 py-5">
               <?php
               foreach ($review_texts as $review) {
                 $image = $review['type'] == 0 ? 'assets/images/comment_2.webp' : 'assets/images/comment_1.webp';
               ?>
 
                 <div class="swiper-slide review_swiper__slide d-flex flex-column align-items-center px-4 py-4">
-                  <img src="<?= $image ?>" alt="">
-                  <h3 class="py-3"><?= $review['title'] ?></h3>
+                  <div class="d-flex flex-column align-items-center w-100">
+                    <img src="<?= $image ?>" alt="<?= $review['title'] ?>">
+                    <h3><?= $review['title'] ?></h3>
+                    <p><?= $review['age'] ?>, <?= $review['city'] ?></p>
+                  </div>
                   <p class="text-start"><?= $review['text'] ?></p>
                 </div>
 
