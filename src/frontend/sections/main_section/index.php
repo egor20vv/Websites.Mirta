@@ -4,11 +4,11 @@
 
     <div class="row h-100">
       <div class="col h-100 d-flex flex-column justify-content-between">
-        <div class="main_section_static__wrapper d-flex flex-column justify-content-between ps-5">
+        <div class="main_section_static__wrapper d-flex flex-column justify-content-between ps-md-5 pt-sm-3 pt-4">
           <img class="main_section_static_logo" src="<?=$general_logo_url?>"></img>
 
-          <div class="main_section_static_header__wrapper white-text">
-            <h1 class="mb-5"><?=$main_static_header?></h1>
+          <div class="main_section_static_header__wrapper white-text d-md-block d-flex justify-content-center">
+            <h1 class="mb-5 text-md-start text-center"><?=$main_static_header?></h1>
           </div>
         </div>
 
@@ -41,9 +41,9 @@
 
             
 
-            <div class="container main_swiper_slide_content__container white-text ps-5">
+            <div class="container main_swiper_slide_content__container white-text ps-md-5 d-md-block d-flex flex-column align-items-center">
               <div class="divider-main mb-4"></div>
-              <h3><?=$data['subheader']?></h3>
+              <h3 class="text-md-start text-center"><?=$data['subheader']?></h3>
             </div>
 
           </div>
@@ -56,8 +56,8 @@
     <div class="swiper-pagination"></div>
 
     <!-- If we need navigation buttons -->
-    <div class="swiper-button-prev"></div>
-    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev d-md-flex d-none"></div>
+    <div class="swiper-button-next d-md-flex d-none"></div>
   </div>
 
 </section>

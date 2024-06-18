@@ -33,6 +33,8 @@
     height: 100%;
     left: 0;
     right: 0;
+
+    pointer-events: none;
 }
 
 .main_swiper_bg_image {
@@ -72,6 +74,7 @@
 }
 
 .main_section_static__button {
+    pointer-events: all;
     color: var(--color-button);
     border: unset;
     background-color: unset;
@@ -86,14 +89,36 @@
 
 
 
-/* @media (max-width: 1200px) {
+@media (max-width: 1200px) {
     :root {
-        --main-text-width: 60%;
+        /* --main-text-width: 60%; */
     }
 }
 
 @media (max-width: 992px) {
 	:root {
-        --main-text-width: 80%;
+        --main-text-width: 70%;
     }
-} */
+}
+
+@media (max-width: 768px) {
+    :root {
+        --main-text-width: 90%;
+        --main-logo-width: 60px;
+    }
+
+
+}
+
+@media (max-width: 576px) {
+    :root {
+        --main-text-width: 80%;
+        --main-logo-width: 50px;
+    }
+}
+
+@media (max-width: 450px) {
+    :root {
+        --main-text-width: 100%;
+    }
+}
