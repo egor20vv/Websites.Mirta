@@ -3,9 +3,7 @@
 	/* Colors */
 	--color-1: #ffffff;
 	--color-2: #000000;
-	--color-error: #A34343;
-	;
-
+	--color-error: #a34343;
 	/* Backgrounds */
 	--color-background: #f1f0ec;
 	--color-background-review: #ffffff;
@@ -82,24 +80,22 @@ h3 {
 	line-height: var(--lh-h3);
 }
 
-p, a {
+p,
+a {
 	font-family: var(--font-khula);
 	font-size: var(--size-text);
 	font-weight: 400;
 	line-height: var(--lh-p);
-	display: -webkit-box;
-	-webkit-box-orient: vertical;
-	-webkit-line-clamp: 4;
-	overflow: hidden;
-	text-overflow: ellipsis;
 }
 
-footer p, a {
+footer p,
+a {
 	font-size: var(--size-footer);
 	line-height: var(--lh-footer);
 }
 
-p.caption, a.caption {
+p.caption,
+a.caption {
 	font-size: var(--size-caption);
 	line-height: var(--lh-caption);
 }

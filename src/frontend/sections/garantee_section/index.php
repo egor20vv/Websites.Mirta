@@ -30,8 +30,8 @@
       <div class="col-12">
         <div class="divider-content mb-3"></div>
 
-        <div class="garantee_section_lead__wrapper d-flex align-items-start gap-4">
-          <div class="garantee_section_text__wrapper">
+        <div class="garantee_section_lead__wrapper d-flex flex-wrap justify-content-center align-items-start justify-content-lg-end gap-4">
+          <div class="garantee_section_text__wrapper text-center text-lg-end">
             <p><?= $garantee_ref['text'] ?></p>
           </div>
           <div class="garantee_section_button__wrapper d-flex">
