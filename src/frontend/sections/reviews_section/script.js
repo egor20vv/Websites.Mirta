@@ -17,4 +17,14 @@ $(document).ready(function () {
 			},
 		},
 	})
+
+	$('.review_swiper__slide').hover(
+		function () {
+			$(this).addClass('expanded')
+			$(this).siblings().removeClass('expanded')
+		},
+		function () {
+			$(this).removeClass('expanded')
+		}
+	)
 })

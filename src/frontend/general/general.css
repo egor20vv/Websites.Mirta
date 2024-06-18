@@ -43,7 +43,6 @@
 	--lh-footer: 24px;
 	--lh-caption: 18px;
 
-
 	/* Section */
 	--vertical-section-padding: 40px;
 }
@@ -88,6 +87,11 @@ p, a {
 	font-size: var(--size-text);
 	font-weight: 400;
 	line-height: var(--lh-p);
+	display: -webkit-box;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 4;
+	overflow: hidden;
+	text-overflow: ellipsis;
 }
 
 footer p, a {
@@ -157,13 +161,8 @@ button:hover {
 	background-color: var(--color-background-review);
 }
 
-
-
-
-
 /* Media */
 @media (max-width: 1400px) {
-	
 }
 
 @media (max-width: 1200px) {
@@ -187,7 +186,6 @@ button:hover {
 		--size-h2: 34px;
 
 		--size-h3: 24px;
-
 	}
 }
 
@@ -224,7 +222,6 @@ button:hover {
 	:root {
 		--lh-p: 26px;
 	}
-	
 }
 
 @media (max-width: 357px) {
@@ -234,5 +231,4 @@ button:hover {
 }
 
 @media (max-width: 298px) {
-	
 }

@@ -86,7 +86,7 @@ eval("$(document).ready(function () {\n  var swiper = new Swiper('.main_section_
   \******************************************************/
 /***/ (() => {
 
-eval("$(document).ready(function () {\n  var swiper = new Swiper('.reviewSwiper', {\n    slidesPerView: 1,\n    spaceBetween: 10,\n    loop: true,\n    pagination: {\n      el: '.review_swiper__pagination'\n    },\n    autoplay: {\n      delay: 8500,\n      disableOnInteraction: false\n    },\n    breakpoints: {\n      992: {\n        slidesPerView: 2,\n        spaceBetween: 30\n      }\n    }\n  });\n});\n\n//# sourceURL=webpack://src/../frontend/sections/reviews_section/script.js?");
+eval("$(document).ready(function () {\n  var swiper = new Swiper('.reviewSwiper', {\n    slidesPerView: 1,\n    spaceBetween: 10,\n    loop: true,\n    pagination: {\n      el: '.review_swiper__pagination'\n    },\n    autoplay: {\n      delay: 8500,\n      disableOnInteraction: false\n    },\n    breakpoints: {\n      992: {\n        slidesPerView: 2,\n        spaceBetween: 30\n      }\n    }\n  });\n  $('.review_swiper__slide').hover(function () {\n    $(this).addClass('expanded');\n    $(this).siblings().removeClass('expanded');\n  }, function () {\n    $(this).removeClass('expanded');\n  });\n});\n\n//# sourceURL=webpack://src/../frontend/sections/reviews_section/script.js?");
 
 /***/ }),
 
