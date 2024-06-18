@@ -30,23 +30,21 @@
 }
 
 @media (max-width: 1399px) {
-	.garantee_info__wrapper {
-		width: 70%;
+	.garantee_block__wrapper {
+		flex-direction: column;
+		height: fit-content;
 	}
-}
 
-@media (max-width: 1199px) {
 	.garantee_info__wrapper {
-		width: 80%;
+		width: 100%;
+		height: 100%;
 	}
-}
 
-@media (max-width: 992px) {
-	.garantee_info__wrapper {
-		width: 90%;
+	.garantee_image__wrapper {
+		position: relative;
 	}
 
 	.garantee_image__wrapper img {
-		width: 100%;
+		max-width: 100%;
 	}
 }
