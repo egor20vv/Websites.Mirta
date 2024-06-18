@@ -3,7 +3,8 @@
 	/* Colors */
 	--color-1: #ffffff;
 	--color-2: #000000;
-	--color-error: #a34343;
+	--color-error: #A34343;
+	;
 
 	/* Backgrounds */
 	--color-background: #f1f0ec;
@@ -82,19 +83,19 @@ h3 {
 	line-height: var(--lh-h3);
 }
 
-p {
+p, a {
 	font-family: var(--font-khula);
 	font-size: var(--size-text);
 	font-weight: 400;
 	line-height: var(--lh-p);
 }
 
-footer p {
+footer p, a {
 	font-size: var(--size-footer);
 	line-height: var(--lh-footer);
 }
 
-p.caption {
+p.caption, a.caption {
 	font-size: var(--size-caption);
 	line-height: var(--lh-caption);
 }
@@ -227,7 +228,9 @@ button:hover {
 }
 
 @media (max-width: 357px) {
-	
+	:root {
+		--lh-caption: 16px;
+	}
 }
 
 @media (max-width: 298px) {
