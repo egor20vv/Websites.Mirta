@@ -1,13 +1,13 @@
 $(document).ready(function () {
-	const swiper = new Swiper('.main-seciton-swiper--container', {
+    const swiper = new Swiper('.main_section_swiper__container', {
         loop: true,
-
         pagination: {
-            el: '.main-swiper-pagination',
+            el: '.swiper-pagination',
+            clickable: true,
         },
         navigation: {
-            nextEl: '.main-swiper-button-next',
-            prevEl: '.main-swiper-button-prev',
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
         },
-    })
-})
+    });
+});
