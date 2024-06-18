@@ -1,0 +1,39 @@
+.review_swiper__wrapper {
+	height: 450px;
+}
+
+.review_swiper__slide {
+	max-width: 655px;
+	height: 100%;
+	border-radius: 30px;
+	border: 2px solid var(--color-border);
+	background-color: var(--color-background-review);
+}
+
+.review_swiper__slide img {
+	max-width: 100px;
+}
+
+.swiper-pagination-bullet {
+	width: 10px;
+	height: 10px;
+	background: transparent;
+	opacity: 1;
+	border: 1px solid var(--color-border);
+}
+
+.swiper-pagination-bullet-active {
+	width: 15px;
+	height: 15px;
+	background: var(--color-border);
+}
+
+.reviews_section_button__wrapper {
+	justify-content: end;
+}
+
+@media (max-width: 400px) {
+	.reviews_section_button__wrapper {
+		justify-content: center;
+	}
+}
