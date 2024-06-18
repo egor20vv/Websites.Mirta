@@ -173,6 +173,9 @@ button:hover {
 		--size-h1: 54px;
 		--lh-h1: 76px;
 
+		--size-h2: 38px;
+		--lh-h2: 63px;
+
 		--size-h3: 24px;
 		--lh-h3: 38px;
 	}
@@ -182,6 +185,8 @@ button:hover {
 	:root {
 		--size-h1: 50px;
 		--lh-h1: 68px;
+
+		--size-h2: 34px;
 
 		--size-h3: 24px;
 
@@ -193,8 +198,12 @@ button:hover {
 		--size-h1: 46px;
 		--lh-h1: 62px;
 
+		--size-h2: 30px;
+
 		--size-h3: 20px;
 		--lh-h3: 34px;
+
+		--size-text: 18px;
 	}
 }
 
@@ -203,12 +212,20 @@ button:hover {
 		--size-h1: 40px;
 		--lh-h1: 56px;
 
+		--size-h2: 24px;
+
 		--size-h3: 20px;
-		--lh-h3: 32px
+		--lh-h3: 32px;
+
+		--size-text: 16px;
+		--lh-p: 26px;
 	}
 }
 
-@media (max-width: 427px) {
+@media (max-width: 450px) {
+	:root {
+		--lh-p: 26px;
+	}
 	
 }
 
@@ -229,10 +246,15 @@ button:hover {
     --main-text-width: 50%;
 
     --main-devider-height: 3px;
+
+    /* --main-min-section-height: 570px; */
+    --main-min-section-height: 100vh;
+
 }
 
 .main_section {
     height: 100vh;
+    min-height: var(--main-min-section-height);
     overflow: hidden;
 }
 
@@ -317,12 +339,14 @@ button:hover {
 @media (max-width: 1200px) {
     :root {
         /* --main-text-width: 60%; */
+        --main-min-section-height: 500px;
     }
 }
 
 @media (max-width: 992px) {
 	:root {
         --main-text-width: 70%;
+        --main-min-section-height: 474px;
     }
 }
 
@@ -330,6 +354,7 @@ button:hover {
     :root {
         --main-text-width: 90%;
         --main-logo-width: 60px;
+        --main-min-section-height: 474px;
     }
 
 
@@ -339,12 +364,21 @@ button:hover {
     :root {
         --main-text-width: 80%;
         --main-logo-width: 50px;
+
+        --main-min-section-height: 390px;
     }
 }
 
 @media (max-width: 450px) {
     :root {
         --main-text-width: 100%;
+    }
+}
+
+@media (max-width: 339px) {
+    :root {
+        --main-text-width: 100%;
+        --main-min-section-height: 504px;
     }
 }
 /*!**********************************************************************************************!*\

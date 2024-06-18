@@ -4,10 +4,15 @@
     --main-text-width: 50%;
 
     --main-devider-height: 3px;
+
+    /* --main-min-section-height: 570px; */
+    --main-min-section-height: 100vh;
+
 }
 
 .main_section {
     height: 100vh;
+    min-height: var(--main-min-section-height);
     overflow: hidden;
 }
 
@@ -92,12 +97,14 @@
 @media (max-width: 1200px) {
     :root {
         /* --main-text-width: 60%; */
+        --main-min-section-height: 500px;
     }
 }
 
 @media (max-width: 992px) {
 	:root {
         --main-text-width: 70%;
+        --main-min-section-height: 474px;
     }
 }
 
@@ -105,6 +112,7 @@
     :root {
         --main-text-width: 90%;
         --main-logo-width: 60px;
+        --main-min-section-height: 474px;
     }
 
 
@@ -114,11 +122,20 @@
     :root {
         --main-text-width: 80%;
         --main-logo-width: 50px;
+
+        --main-min-section-height: 390px;
     }
 }
 
 @media (max-width: 450px) {
     :root {
         --main-text-width: 100%;
+    }
+}
+
+@media (max-width: 339px) {
+    :root {
+        --main-text-width: 100%;
+        --main-min-section-height: 504px;
     }
 }
