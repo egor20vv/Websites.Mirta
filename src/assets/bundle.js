@@ -76,7 +76,7 @@ eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../front
   \***************************************************/
 /***/ (() => {
 
-eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/sections/main_section/script.js?");
+eval("$(document).ready(function () {\n  var swiper = new Swiper('.main_section_swiper__container', {\n    loop: true,\n    pagination: {\n      el: '.swiper-pagination',\n      clickable: true\n    },\n    navigation: {\n      nextEl: '.swiper-button-next',\n      prevEl: '.swiper-button-prev'\n    }\n  });\n});\n\n//# sourceURL=webpack://src/../frontend/sections/main_section/script.js?");
 
 /***/ }),
 
