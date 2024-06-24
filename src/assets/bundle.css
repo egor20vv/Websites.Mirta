@@ -17,6 +17,7 @@
 
 	/* Buttons */
 	--color-button: #f1f0ec;
+	--color-button-fixed: #ba9572;
 	--color-button-footer: #ba9572;
 	--color-button-hover: #74615c;
 
@@ -706,9 +707,27 @@ textarea:focus {
 	}
 }
 
-/*!*******************************************************************************!*\
-  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/privacy.css ***!
-  \*******************************************************************************/
+/*!******************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/components/fixed_button/fixed_button.css ***!
+  \******************************************************************************************************/
+.fixed_button__wrapper {
+	position: fixed;
+
+	bottom: 10px;
+	right: 50px;
+
+	width: 100px;
+	height: 100px;
+
+	background-color: var(--color-button-fixed);
+  
+	z-index: 10;
+	border-radius: 50%;
+}
+
+/*!***************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/privacy/privacy.css ***!
+  \***************************************************************************************/
 .privacy_modal__content {
 	background-color: var(--color-background);
 	padding: 20px;
@@ -745,4 +764,9 @@ textarea:focus {
 	left: 25px;
 	color: var(--color-1);
 }
+
+/*!***************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/contact/contact.css ***!
+  \***************************************************************************************/
+
 
