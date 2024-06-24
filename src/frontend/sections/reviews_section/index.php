@@ -5,7 +5,7 @@
       <div class="col-12">
 
         <div class="reviews_section_title__wrapper">
-          <h2><?= $review_header ?></h2>
+          <h2 data-aos="fade-right"><?= $review_header ?></h2>
         </div>
 
       </div>
@@ -44,7 +44,7 @@
         <div class="divider-content mb-3"></div>
 
         <div class="reviews_section_button__wrapper d-flex">
-          <button class="px-5 py-2"><?= $review_ref['button'] ?></button>
+          <button class="px-5 py-2" data-aos="fade-down-left"><?= $review_ref['button'] ?></button>
         </div>
       </div>
     </div>
