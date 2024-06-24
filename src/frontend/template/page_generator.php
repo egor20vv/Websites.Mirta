@@ -37,6 +37,9 @@ function get_footer()
     <!-- Footer -->
     <?php require_once 'frontend/components/footer.php' ?>
 
+    <!-- Modals -->
+    <?php require_once 'frontend/modal/privacy.php' ?>
+
     <!-- CDN -->
     <?php require_once 'frontend/cdn/bottom.php' ?>
 
