@@ -34,11 +34,15 @@ function get_footer()
 {
   ?>
 
+    <!-- Components -->
+    <?php require_once 'frontend/components/fixed_button/fixed_button.php' ?>
+
     <!-- Footer -->
     <?php require_once 'frontend/components/footer.php' ?>
 
     <!-- Modals -->
-    <?php require_once 'frontend/modal/privacy.php' ?>
+    <?php require_once 'frontend/modal/privacy/privacy.php' ?>
+    <?php require_once 'frontend/modal/contact/contact.php' ?>
 
     <!-- CDN -->
     <?php require_once 'frontend/cdn/bottom.php' ?>

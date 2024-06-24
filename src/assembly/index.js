@@ -7,7 +7,10 @@ import '../frontend/sections/reviews_section/style.css'
 import '../frontend/sections/contacts_section/style.css'
 import '../frontend/sections/garantee_section/style.css'
 
-import '../frontend/modal/privacy.css'
+import '../frontend/components/fixed_button/fixed_button.css'
+
+import '../frontend/modal/privacy/privacy.css'
+import '../frontend/modal/contact/contact.css'
 
 // Js
 import '../frontend/general/general.js'
