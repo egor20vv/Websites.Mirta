@@ -55,10 +55,8 @@
                   <label class="white-text" for="<?= $value['id'] ?>"><?= $value['text'] ?></label>
 
                   <div class="contact_form__input white-text">
-                    <!-- <div class="contact_form_textarea__wrapper"> -->
                     <textarea type="<?= $value['type'] ?>" name="<?= $value['id'] ?>" id="<?= $value['id'] ?>" maxlength="126" class="w-100"></textarea>
                     <div class="contact_form_textarea__counter"></div>
-                    <!-- </div> -->
                   </div>
 
                   <div class="contact_form_error__wrapper contact_form_error__textarea">
@@ -77,19 +75,21 @@
               </div>
 
               <?php
-                $value = end($contact_form_text);
+              $value = end($contact_form_text);
               ?>
               <div class="col-sm-8 contact_form_button__col d-flex mb-sm-0 mb-4">
-                
+
                 <div class="contact_form_checkbox__wrapper w-100 d-flex justify-content-start flex-column">
 
                   <div class="contact_form_checkbox__container d-flex">
                     <div class="contact_form__checkbox">
                       <input type="<?= $value['type'] ?>" name="<?= $value['id'] ?>" id="<?= $value['id'] ?>">
                     </div>
-
-                    <label class="ms-2 white-text"><?= $value['text'] ?>
-                      <span class="text-error color-error">*</span>
+                    <label class="ms-2 white-text">
+                      <a class="contact_open_privacy_policy__button" data-bs-toggle="modal" data-bs-target="#privacyModal">
+                        <?= $value['text'] ?>
+                        <?php if ($value['is_required']) { ?> <span class="color-error text-error">*</span> <?php } ?>
+                      </a>
                     </label>
                   </div>
 
@@ -133,35 +133,35 @@
 
         <ul class="footer_list__ul ps-0">
           <?php
-            foreach($contacts_texts as $index => $contact_value) {
+          foreach ($contacts_texts as $index => $contact_value) {
           ?>
 
             <li class="mb-4">
               <div class="footer_item__wrapper d-flex align-items-center">
                 <div class="footer_item_svg__wrapper white-text">
-                  <?=$contact_value['svg']?>
+                  <?= $contact_value['svg'] ?>
                 </div>
                 <div class="footer_item_value__wrapper ms-3">
-                  <p class="white-text mb-0"><?=$contact_value['name']?></p>
+                  <p class="white-text mb-0"><?= $contact_value['name'] ?></p>
                   <?php
-                    if ($contact_value['is_ref']) {
+                  if ($contact_value['is_ref']) {
                   ?>
-                    <a class="caption white-text" href="<?= $contact_value['ref'] ?>" target="_blank"><?=$contact_value['value']?></a>
+                    <a class="caption white-text" href="<?= $contact_value['ref'] ?>" target="_blank"><?= $contact_value['value'] ?></a>
                   <?php
-                    } else {
+                  } else {
                   ?>
-                    <p class="caption white-text mb-0"><?=$contact_value['value']?></p>
+                    <p class="caption white-text mb-0"><?= $contact_value['value'] ?></p>
                   <?php
-                    }
+                  }
                   ?>
                 </div>
               </div>
             </li>
 
           <?php
-            }
+          }
           ?>
-          
+
         </ul>
       </div>
     </div>
