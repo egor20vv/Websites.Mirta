@@ -26,7 +26,7 @@ eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _fro
   \**************************************/
 /***/ (() => {
 
-eval("$(document).ready(function () {\n  console.log('General JS logic is working');\n});\n\n//# sourceURL=webpack://src/../frontend/general/general.js?");
+eval("$(document).ready(function () {});\n\n//# sourceURL=webpack://src/../frontend/general/general.js?");
 
 /***/ }),
 

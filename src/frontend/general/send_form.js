@@ -208,18 +208,31 @@ class ValidatorHandler {
 
 		$(errorElId).addClass('d-none')
 		if (!isShowErrorOccurred) {
-			$(errorElId).parent().parent().find('.contact_form__input').removeClass('contact_form__error_state')
-			$element.parent().find('.contact_form_textarea__counter').removeClass('contact_form_textarea_error__counter')
+			$(errorElId)
+				.parent()
+				.parent()
+				.find('.contact_form__input')
+				.removeClass('contact_form__error_state')
+			$element
+				.parent()
+				.find('.contact_form_textarea__counter')
+				.removeClass('contact_form_textarea_error__counter')
 		}
-
 	}
 
 	showError($element, error_type) {
 		const errorElId = '#' + $element.get(0).id + '-' + error_type
 
 		$(errorElId).removeClass('d-none')
-		$(errorElId).parent().parent().find('.contact_form__input').addClass('contact_form__error_state')
-		$element.parent().find('.contact_form_textarea__counter').addClass('contact_form_textarea_error__counter')
+		$(errorElId)
+			.parent()
+			.parent()
+			.find('.contact_form__input')
+			.addClass('contact_form__error_state')
+		$element
+			.parent()
+			.find('.contact_form_textarea__counter')
+			.addClass('contact_form_textarea_error__counter')
 	}
 }
 
@@ -290,8 +303,8 @@ class ApplicationSender {
 	}
 
 	redirect_to_result(isSuccess) {
-		console.log(isSuccess)
-		// window.location.href = `/result.php?isSuccess=${isSuccess}`
+		// console.log(isSuccess)
+		window.location.href = `/result.php?isSuccess=${isSuccess}`
 	}
 
 	start_load() {
