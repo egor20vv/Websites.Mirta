@@ -7,5 +7,8 @@
 <!-- Country Selector (Phone entering) -->
 <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@19.2.14/build/js/intlTelInput.min.js"></script>
 
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
 <!-- Own scripts -->
 <script defer src="./assets/bundle.js?ver=1.0"></script>
