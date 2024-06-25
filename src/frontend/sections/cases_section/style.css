@@ -1,0 +1,13 @@
+.cases_section__wrapper {
+	position: relative;
+	overflow: hidden;
+}
+
+.cases_section_background_image__wrapper {
+	position: absolute;
+	z-index: -1;
+}
+
+.cases_section_background_image__wrapper img {
+	background-size: contain;
+}
