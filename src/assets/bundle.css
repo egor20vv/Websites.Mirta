@@ -385,6 +385,19 @@ button:hover {
 /*!**********************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/cases_section/style.css ***!
   \**********************************************************************************************/
+.cases_section__wrapper {
+	position: relative;
+	overflow: hidden;
+}
+
+.cases_section_background_image__wrapper {
+	position: absolute;
+	z-index: -1;
+}
+
+.cases_section_background_image__wrapper img {
+	background-size: contain;
+}
 
 /*!************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/reviews_section/style.css ***!
