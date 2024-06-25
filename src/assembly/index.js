@@ -11,6 +11,7 @@ import '../frontend/components/fixed_button/fixed_button.css'
 
 import '../frontend/modal/privacy/privacy.css'
 import '../frontend/modal/contact/contact.css'
+import '../frontend/modal/project/project.css'
 
 // Js
 import '../frontend/general/general.js'

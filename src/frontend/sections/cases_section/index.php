@@ -4,6 +4,9 @@
     <div class="row">
       <div class="col">
 
+        <button class="cases_call_modal_button" project-id="1">hello 1</button>
+        <button class="cases_call_modal_button" project-id="2">hello 2</button>
+
         <?php
         foreach ($cases_data as $key => $value) {
         ?>

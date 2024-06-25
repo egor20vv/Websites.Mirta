@@ -24,5 +24,6 @@ get_head($header_text);
 <!-- Modals -->
 <?php require_once 'frontend/modal/privacy/privacy.php' ?>
 <?php require_once 'frontend/modal/contact/contact.php' ?>
+<?php require_once 'frontend/modal/project/project.php' ?>
 
 <?php get_footer() ?>
