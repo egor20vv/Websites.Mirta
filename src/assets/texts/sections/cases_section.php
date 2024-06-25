@@ -1,257 +1,986 @@
 <?php
 
+require_once 'backend/models/Case.php';
+
 $cases_header = "Несколько реальных кейсов";
 
-$cases = [
-    "resale" => [
+$cases_data = [
+    new CaseData(
+        "1",
+        "Peninsula 2",
+        "Тип сделки: перепродажа",
+        "/assets/images/cases/case-1.webp",
+        "/assets/images/cases/case-1-bg.webp",
         [
-            "title" => "Peninsula 2",
-            "desc" => "Дубай / Студия",
-            "type" => "Тип сделки: перепродажа",
-            "price_title" => "Цена покупки",
-            "price_content" => "727 000 AED (199 000 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "30%, 218 000 AED (59 750 $)",
-            "resale_title" => "Через сколько перепродали",
-            "resale_content" => "12 месяцев",
-            "resale_price_title" => "Цена перепродажи",
-            "resale_price_content" => "900 000 AED (246 600 $)",
-            "profit_title" => "Прибыль",
-            "profit_content" => "173 000 AED (47 400 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "79%",
-            "img" => "/assets/images/cases/case-1.webp",
-            "bg" => "/assets/images/cases/case-1-bg.webp"
+            new Brief(
+                "Тип недвижимости",
+                "Студия"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
         ],
         [
-            "title" => "Peninsula 3",
-            "desc" => "Дубай / 1 комната",
-            "type" => "Тип сделки: перепродажа",
-            "price_title" => "Цена покупки",
-            "price_content" => "1 300 000 AED (356 000 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "50%, 650 000 AED (178 000 $)",
-            "resale_title" => "Через сколько перепродали",
-            "resale_content" => "20 месяцев",
-            "resale_price_title" => "Цена перепродажи",
-            "resale_price_content" => "1 620 000 AED (423 800 $)",
-            "profit_title" => "Прибыль",
-            "profit_content" => "320 000 AED (87 670 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "49%",
-            "img" => "/assets/images/cases/case-2.webp",
-            "bg" => "/assets/images/cases/case-2-bg.webp"
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
         ],
         [
-            "title" => "AHAD",
-            "desc" => "Дубай / 1 комната",
-            "type" => "Тип сделки: перепродажа",
-            "price_title" => "Цена покупки",
-            "price_content" => "1 530 000 AED (419 200 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "50%, 765 000 AED (209 600 $)",
-            "resale_title" => "Через сколько перепродали",
-            "resale_content" => "18 месяцев",
-            "resale_price_title" => "Цена перепродажи",
-            "resale_price_content" => "1 880 000 AED (515 000 $)",
-            "profit_title" => "Прибыль",
-            "profit_content" => "350 000 AED (95 900 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "46%",
-            "img" => "/assets/images/cases/case-3.webp",
-            "bg" => "/assets/images/cases/case-3-bg.webp"
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
         ],
         [
-            "title" => "Madinat Jumeirah Living",
-            "desc" => "Дубай / 2 комнаты",
-            "type" => "Тип сделки: перепродажа",
-            "price_title" => "Цена покупки",
-            "price_content" => "2 690 000 AED (737 000 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "30%, 807 000 AED (221 090 $)",
-            "resale_title" => "Через сколько перепродали",
-            "resale_content" => "6 месяцев",
-            "resale_price_title" => "Цена перепродажи",
-            "resale_price_content" => "3 000 000 AED (822 000 $)",
-            "profit_title" => "Прибыль",
-            "profit_content" => "310 000 AED (84 932 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "38,4%",
-            "img" => "/assets/images/cases/case-4.webp",
-            "bg" => "/assets/images/cases/case-4-bg.webp"
+            new Property(
+                "",
+                "Цена покупки",
+                "727 000 AED (199 000 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "30%, 218 000 AED (59 750 $)"
+            ),
+            new Property(
+                "",
+                "Через сколько перепродали",
+                "12 месяцев"
+            ),
+            new Property(
+                "",
+                "Цена перепродажи",
+                "900 000 AED (246 600 $)"
+            ),
+            new Property(
+                "",
+                "Прибыль",
+                "173 000 AED (47 400 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "79%"
+            ),
         ],
         [
-            "title" => "Peninsula 3",
-            "desc" => "Дубай / Студия",
-            "type" => "Тип сделки: перепродажа",
-            "price_title" => "Цена покупки",
-            "price_content" => "651 600 AED (178 500 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "30%, 195 500 AED (53 500 $)",
-            "resale_title" => "Через сколько перепродали",
-            "resale_content" => "18 месяцев",
-            "resale_price_title" => "Цена перепродажи",
-            "resale_price_content" => "800 000 AED (219 200 $)",
-            "profit_title" => "Прибыль",
-            "profit_content" => "148 400 AED (40 700 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "76%",
-            "img" => "/assets/images/cases/case-5.webp",
-            "bg" => "/assets/images/cases/case-5-bg.webp"
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
         ],
-    ],
-    "rental" => [
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "2",
+        "Peninsula 3",
+        "Тип сделки: перепродажа",
+        "/assets/images/cases/case-2.webp",
+        "/assets/images/cases/case-2-bg.webp",
         [
-            "title" => "AHAD",
-            "desc" => "Дубай / Студия",
-            "type" => "Тип сделки: выгодная аренда",
-            "price_title" => "Цена покупки",
-            "price_content" => "750 000 AED",
-            "funds_title" => "Свои средства",
-            "funds_content" => "100%",
-            "cost_rent_title" => "Стоимость аренды",
-            "cost_rent_content" => "144 000 AED/год (39 450 $)",
-            "when_rented_title" => "Когда сдали в аренду",
-            "when_rented_content" => "20 месяцев, как получили ключи",
-            "rental_yield_title" => "Годовая доходность от аренды",
-            "rental_yield_content" => "19,2%",
-            "img" => "/assets/images/cases/case-6.webp",
-            "bg" => "/assets/images/cases/case-6-bg.webp"
+            new Brief(
+                "Тип недвижимости",
+                "1 комната"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
         ],
         [
-            "title" => "Binghatti",
-            "desc" => "Дубай / Студия",
-            "type" => "Тип сделки: выгодная аренда",
-            "price_title" => "Цена покупки",
-            "price_content" => "865 800 AED (237 200 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "100%",
-            "cost_rent_title" => "Стоимость аренды",
-            "cost_rent_content" => "96 000 AED/год (26 300 $)",
-            "when_rented_title" => "Когда сдали в аренду",
-            "when_rented_content" => "17 месяцев, как получили ключи",
-            "rental_yield_title" => "Годовая доходность от аренды",
-            "rental_yield_content" => "11%",
-            "img" => "/assets/images/cases/case-7.webp",
-            "bg" => "/assets/images/cases/case-7-bg.webp"
-        ],
-    ],
-    "profitable_deal" => [
-        [
-            "title" => "J One",
-            "desc" => "Дубай / 1 комната",
-            "type" => "Тип сделки: выгодная сделка с рассрочкой платежей после получения ключей",
-            "price_title" => "Цена покупки",
-            "price_content" => "2 250 000 AED (616 500 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "35%, 787 500 AED (215 800 $)",
-            "cost_rent_title" => "Стоимость аренды",
-            "cost_rent_content" => "186 000 AED/год (51 000 $)",
-            "when_rented_title" => "Когда сдали в аренду",
-            "when_rented_content" => "3 месяцев, как получили ключи",
-            "payment_type_title" => "Тип оплаты",
-            "payment_type_content" => "30% при покупке, 70% в течение 3 лет",
-            "img" => "/assets/images/cases/case-8.webp",
-            "bg" => "/assets/images/cases/case-8-bg.webp"
-        ]
-    ],
-    "price_increase" => [
-        [
-            "title" => "Keningston Waters",
-            "desc" => "Дубай / 3 комнаты",
-            "type" => "Тип сделки: рост цены",
-            "price_title" => "Цена покупки",
-            "price_content" => "2 440 000 AED (668 500 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "50%",
-            "current_market_price_title" => "Текущая рыночная цена",
-            "current_market_price_content" => "3 350 000 AED (917 800 $)",
-            "time_since_purchase_title" => "Время с покупки",
-            "time_since_purchase_content" => "24 месяца",
-            "cost_increase_title" => "Прирост стоимости",
-            "cost_increase_content" => "910 000 AED (249 300 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "37,3%",
-            "growth_title" => "Через сколько месяцев рост",
-            "growth_content" => "Семья с 3 детьми покупала квартиру для себя. Получение ключей через 6 месяцев + оплата оставшихся 50%",
-            "img" => "/assets/images/cases/case-9.webp",
-            "bg" => "/assets/images/cases/case-9-bg.webp"
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
         ],
         [
-            "title" => "Central Bay 1",
-            "desc" => "Рас-эль-Хайма / 1 комната",
-            "type" => "Тип сделки: рост цены",
-            "price_title" => "Цена покупки",
-            "price_content" => "981 000 AED (268 767 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "40%",
-            "current_market_price_title" => "Текущая рыночная цена",
-            "current_market_price_content" => "1 550 000 AED (424 700 $)",
-            "time_since_purchase_title" => "Время с покупки",
-            "time_since_purchase_content" => "18 месяца",
-            "cost_increase_title" => "Прирост стоимости",
-            "cost_increase_content" => "569 000 AED, (156 000 $)",
-            "roi_title" => "ROI",
-            "roi_content" => "58%",
-            "growth_title" => "",
-            "growth_content" => "",
-            "img" => "/assets/images/cases/case-10.webp",
-            "bg" => "/assets/images/cases/case-10-bg.webp"
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
         ],
         [
-            "title" => "Binghatti",
-            "desc" => "Дубай / Студия",
-            "type" => "Тип сделки: рост цены",
-            "price_title" => "Цена покупки",
-            "price_content" => "865 800 AED (237 200 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "100%",
-            "current_market_price_title" => "Текущая рыночная цена",
-            "current_market_price_content" => "1 300 000 AED (356 200 $)",
-            "time_since_purchase_title" => "Время с покупки",
-            "time_since_purchase_content" => "16 месяца",
-            "cost_increase_title" => "Прирост стоимости",
-            "cost_increase_content" => "434 200 AED",
-            "roi_title" => "ROI",
-            "roi_content" => "50%",
-            "growth_title" => "",
-            "growth_content" => "",
-            "img" => "/assets/images/cases/case-11.webp",
-            "bg" => "/assets/images/cases/case-11-bg.webp"
-        ]
-    ],
-    "closed_sales" => [
-        [
-            "title" => "Mag Eye",
-            "desc" => "Дубай / Студия с мебелью",
-            "type" => "Тип сделки: покупка по выгодной цене, Объекты с закрытых продаж",
-            "price_title" => "Цена покупки",
-            "price_content" => "653 000 AED (178 900 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "100%",
-            "current_market_price_title" => "Текущая рыночная цена",
-            "current_market_price_content" => "720 000 AED (356 200 $)",
-            "discount_title" => "Дисконт от рыночной цены",
-            "discount_content" => "67 000 AED, (18 360 $), 10,3%",
-            "img" => "/assets/images/cases/case-12.webp",
-            "bg" => "/assets/images/cases/case-12-bg.webp"
+            new Property(
+                "",
+                "Цена покупки",
+                "1 300 000 AED (356 000 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "50%, 650 000 AED (178 000 $)"
+            ),
+            new Property(
+                "",
+                "Через сколько перепродали",
+                "20 месяцев"
+            ),
+            new Property(
+                "",
+                "Цена перепродажи",
+                "1 620 000 AED (423 800 $)"
+            ),
+            new Property(
+                "",
+                "Прибыль",
+                "320 000 AED (87 670 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "49%"
+            ),
         ],
         [
-            "title" => "Seaside Hills Residence",
-            "desc" => "Аджман / 1 комната",
-            "type" => "Тип сделки: покупка по выгодной цене, Объекты с закрытых продаж",
-            "price_title" => "Цена покупки",
-            "price_content" => "1 632 000 AED (447 100 $)",
-            "funds_title" => "Свои средства",
-            "funds_content" => "10%, 163 200 AED (44 700 $)",
-            "current_market_price_title" => "Текущая рыночная цена",
-            "current_market_price_content" => "1 820 000 AED (498 600 $)",
-            "discount_title" => "Дисконт от рыночной цены",
-            "discount_content" => "188 000 AED, (51 500 $), 11,5%",
-            "img" => "/assets/images/cases/case-13.webp",
-            "bg" => "/assets/images/cases/case-13-bg.webp"
-        ]
-    ]
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "3",
+        "AHAD",
+        "Тип сделки: перепродажа",
+        "/assets/images/cases/case-3.webp",
+        "/assets/images/cases/case-3-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "1 комната"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "1 530 000 AED (419 200 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "50%, 765 000 AED (209 600 $)"
+            ),
+            new Property(
+                "",
+                "Через сколько перепродали",
+                "18 месяцев"
+            ),
+            new Property(
+                "",
+                "Цена перепродажи",
+                "1 880 000 AED (515 000 $)"
+            ),
+            new Property(
+                "",
+                "Прибыль",
+                "350 000 AED (95 900 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "46%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "4",
+        "Madinat Jumeirah Living",
+        "Тип сделки: перепродажа",
+        "/assets/images/cases/case-4.webp",
+        "/assets/images/cases/case-4-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "2 комнаты"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "2 690 000 AED (737 000 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "30%, 807 000 AED (221 090 $)"
+            ),
+            new Property(
+                "",
+                "Через сколько перепродали",
+                "6 месяцев"
+            ),
+            new Property(
+                "",
+                "Цена перепродажи",
+                "3 000 000 AED (822 000 $)"
+            ),
+            new Property(
+                "",
+                "Прибыль",
+                "310 000 AED (84 932 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "38,4%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "5",
+        "Peninsula 3",
+        "Тип сделки: перепродажа",
+        "/assets/images/cases/case-5.webp",
+        "/assets/images/cases/case-5-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "Студия"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "651 600 AED (178 500 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "30%, 195 500 AED (53 500 $)"
+            ),
+            new Property(
+                "",
+                "Через сколько перепродали",
+                "18 месяцев"
+            ),
+            new Property(
+                "",
+                "Цена перепродажи",
+                "800 000 AED (219 200 $)"
+            ),
+            new Property(
+                "",
+                "Прибыль",
+                "148 400 AED (40 700 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "76%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "6",
+        "AHAD",
+        "Тип сделки: выгодная аренда",
+        "/assets/images/cases/case-6.webp",
+        "/assets/images/cases/case-6-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "Студия"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "750 000 AED"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "100%"
+            ),
+            new Property(
+                "",
+                "Стоимость аренды",
+                "144 000 AED/год (39 450 $)"
+            ),
+            new Property(
+                "",
+                "Когда сдали в аренду",
+                "20 месяцев, как получили ключи"
+            ),
+            new Property(
+                "",
+                "Годовая доходность от аренды",
+                "19,2%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "7",
+        "Binghatti",
+        "Тип сделки: выгодная аренда",
+        "/assets/images/cases/case-7.webp",
+        "/assets/images/cases/case-7-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "Студия"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "865 800 AED (237 200 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "100%"
+            ),
+            new Property(
+                "",
+                "Стоимость аренды",
+                "96 000 AED/год (26 300 $)"
+            ),
+            new Property(
+                "",
+                "Когда сдали в аренду",
+                "17 месяцев, как получили ключи"
+            ),
+            new Property(
+                "",
+                "Годовая доходность от аренды",
+                "11%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "8",
+        "J One",
+        "Тип сделки: выгодная сделка с рассрочкой платежей после получения ключей",
+        "/assets/images/cases/case-8.webp",
+        "/assets/images/cases/case-8-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "1 комната"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "2 250 000 AED (616 500 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "35%, 787 500 AED (215 800 $)"
+            ),
+            new Property(
+                "",
+                "Стоимость аренды",
+                "186 000 AED/год (51 000 $)"
+            ),
+            new Property(
+                "",
+                "Когда сдали в аренду",
+                "3 месяцев, как получили ключи"
+            ),
+            new Property(
+                "",
+                "Тип оплаты",
+                "30% при покупке, 70% в течение 3 лет"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "9",
+        "Keningston Waters",
+        "Тип сделки: рост цены",
+        "/assets/images/cases/case-9.webp",
+        "/assets/images/cases/case-9-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "3 комнаты"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "2 440 000 AED (668 500 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "50%"
+            ),
+            new Property(
+                "",
+                "Текущая рыночная цена",
+                "3 350 000 AED (917 800 $)"
+            ),
+            new Property(
+                "",
+                "Когда сдали в аренду",
+                "3 месяцев, как получили ключи"
+            ),
+            new Property(
+                "",
+                "Время с покупки",
+                "24 месяца"
+            ),
+            new Property(
+                "",
+                "Прирост стоимости",
+                "910 000 AED (249 300 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "37,3%"
+            ),
+            new Property(
+                "",
+                "Через сколько месяцев рост",
+                "Семья с 3 детьми покупала квартиру для себя. Получение ключей через 6 месяцев + оплата оставшихся 50%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "10",
+        "Central Bay 1",
+        "Тип сделки: рост цены",
+        "/assets/images/cases/case-10.webp",
+        "/assets/images/cases/case-10-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "1 комната"
+            ),
+            new Brief(
+                "Местоположение",
+                "Рас-эль-Хайма"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "981 000 AED (268 767 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "40%"
+            ),
+            new Property(
+                "",
+                "Текущая рыночная цена",
+                "1 550 000 AED (424 700 $)"
+            ),
+            new Property(
+                "",
+                "Время с покупки",
+                "18 месяца"
+            ),
+            new Property(
+                "",
+                "Прирост стоимости",
+                "569 000 AED (156 000 $)"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "58%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "11",
+        "Binghatti",
+        "Тип сделки: рост цены",
+        "/assets/images/cases/case-11.webp",
+        "/assets/images/cases/case-11-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "Студия"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "865 800 AED (237 200 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "100%"
+            ),
+            new Property(
+                "",
+                "Текущая рыночная цена",
+                "1 300 000 AED (356 200 $)"
+            ),
+            new Property(
+                "",
+                "Время с покупки",
+                "16 месяца"
+            ),
+            new Property(
+                "",
+                "Прирост стоимости",
+                "434 200 AED"
+            ),
+            new Property(
+                "",
+                "ROI",
+                "50%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "12",
+        "Mag Eye",
+        "Тип сделки: покупка по выгодной цене, Объекты с закрытых продаж",
+        "/assets/images/cases/case-12.webp",
+        "/assets/images/cases/case-12-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "Студия с мебелью"
+            ),
+            new Brief(
+                "Местоположение",
+                "Дубай"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "653 000 AED (178 900 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "100%"
+            ),
+            new Property(
+                "",
+                "Текущая рыночная цена",
+                "720 000 AED (356 200 $)"
+            ),
+            new Property(
+                "",
+                "Дисконт от рыночной цены",
+                "67 000 AED, (18 360 $), 10,3%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    ),
+    new CaseData(
+        "13",
+        "Seaside Hills Residence",
+        "Тип сделки: покупка по выгодной цене, Объекты с закрытых продаж",
+        "/assets/images/cases/case-13.webp",
+        "/assets/images/cases/case-13-bg.webp",
+        [
+            new Brief(
+                "Тип недвижимости",
+                "1 комната"
+            ),
+            new Brief(
+                "Местоположение",
+                "Аджман"
+            ),
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new AlbumItem(
+                "img",
+                "header",
+                "description"
+            )
+        ],
+        [
+            new Property(
+                "",
+                "Цена покупки",
+                "1 632 000 AED (447 100 $)"
+            ),
+            new Property(
+                "",
+                "Свои средства",
+                "10%, 163 200 AED (44 700 $)"
+            ),
+            new Property(
+                "",
+                "Текущая рыночная цена",
+                "1 820 000 AED (498 600 $)"
+            ),
+            new Property(
+                "",
+                "Дисконт от рыночной цены",
+                "188 000 AED, (51 500 $), 11,5%"
+            ),
+        ],
+        [
+            new ContentItem(
+                "Title",
+                "Body",
+                ""
+            )
+        ],
+        new Review(
+            "Григорий Константинович",
+            true,
+            "55 лет",
+            "Москва",
+            "Я вам очень благодарен, что вы уделили такое большое количество времени моей сделке, отвечали на огромное количество моих вопросов и все подробно объясняли. С вами очень комфортно работать. Я не самый простой клиент, всегда детально подхожу к задаче, долго анализирую и я чувствовал все время от вас поддержку"
+        ),
+    )
 ];
 
 $cases_button = "Подробнее";

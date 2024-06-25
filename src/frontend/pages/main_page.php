@@ -9,6 +9,9 @@ get_head($header_text);
 <!-- Main -->
 <?php require_once 'frontend/sections/main_section/index.php'; ?>
 
+<!-- Cases -->
+<?php require_once 'frontend/sections/cases_section/index.php'; ?>
+
 <!-- Reviews -->
 <?php require_once 'frontend/sections/reviews_section/index.php'; ?>
 
