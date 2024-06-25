@@ -420,7 +420,7 @@ button:hover {
 }
 
 .review_swiper__slide.expanded {
-	height: 1400px;
+	max-height: 1400px;
 }
 
 .review_swiper__slide.expanded > p {
