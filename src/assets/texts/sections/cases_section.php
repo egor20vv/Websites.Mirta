@@ -37,32 +37,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "727 000 AED (199 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "30%, 218 000 AED (59 750 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_ico.webp",
                 "Через сколько перепродали",
                 "12 месяцев"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_price_ico.webp",
                 "Цена перепродажи",
                 "900 000 AED (246 600 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/profit_ico.webp",
                 "Прибыль",
                 "173 000 AED (47 400 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "79%"
             ),
@@ -114,32 +114,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "1 300 000 AED (356 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "50%, 650 000 AED (178 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_ico.webp",
                 "Через сколько перепродали",
                 "20 месяцев"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_price_ico.webp",
                 "Цена перепродажи",
                 "1 620 000 AED (423 800 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/profit_ico.webp",
                 "Прибыль",
                 "320 000 AED (87 670 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "49%"
             ),
@@ -191,32 +191,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "1 530 000 AED (419 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "50%, 765 000 AED (209 600 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_ico.webp",
                 "Через сколько перепродали",
                 "18 месяцев"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_price_ico.webp",
                 "Цена перепродажи",
                 "1 880 000 AED (515 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/profit_ico.webp",
                 "Прибыль",
                 "350 000 AED (95 900 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "46%"
             ),
@@ -268,32 +268,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "2 690 000 AED (737 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "30%, 807 000 AED (221 090 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_ico.webp",
                 "Через сколько перепродали",
                 "6 месяцев"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_price_ico.webp",
                 "Цена перепродажи",
                 "3 000 000 AED (822 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/profit_ico.webp",
                 "Прибыль",
                 "310 000 AED (84 932 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "38,4%"
             ),
@@ -345,32 +345,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "651 600 AED (178 500 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "30%, 195 500 AED (53 500 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_ico.webp",
                 "Через сколько перепродали",
                 "18 месяцев"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/resale_price_ico.webp",
                 "Цена перепродажи",
                 "800 000 AED (219 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/profit_ico.webp",
                 "Прибыль",
                 "148 400 AED (40 700 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "76%"
             ),
@@ -422,27 +422,27 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "750 000 AED"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "100%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_rent_ico.webp",
                 "Стоимость аренды",
                 "144 000 AED/год (39 450 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/when_rented_ico.webp",
                 "Когда сдали в аренду",
                 "20 месяцев, как получили ключи"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_increase_ico.webp",
                 "Годовая доходность от аренды",
                 "19,2%"
             ),
@@ -494,27 +494,27 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "865 800 AED (237 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "100%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_rent_ico.webp",
                 "Стоимость аренды",
                 "96 000 AED/год (26 300 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/when_rented_ico.webp",
                 "Когда сдали в аренду",
                 "17 месяцев, как получили ключи"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_increase_ico.webp",
                 "Годовая доходность от аренды",
                 "11%"
             ),
@@ -566,27 +566,27 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "2 250 000 AED (616 500 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "35%, 787 500 AED (215 800 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_rent_ico.webp",
                 "Стоимость аренды",
                 "186 000 AED/год (51 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/when_rented_ico.webp",
                 "Когда сдали в аренду",
                 "3 месяцев, как получили ключи"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/payment_type_ico.webp",
                 "Тип оплаты",
                 "30% при покупке, 70% в течение 3 лет"
             ),
@@ -638,42 +638,42 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "2 440 000 AED (668 500 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "50%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "3 350 000 AED (917 800 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/when_rented_ico.webp",
                 "Когда сдали в аренду",
                 "3 месяцев, как получили ключи"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/time_since_purchase_ico.webp",
                 "Время с покупки",
                 "24 месяца"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_increase_ico.webp",
                 "Прирост стоимости",
                 "910 000 AED (249 300 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "37,3%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/growth_ico.webp",
                 "Через сколько месяцев рост",
                 "Семья с 3 детьми покупала квартиру для себя. Получение ключей через 6 месяцев + оплата оставшихся 50%"
             ),
@@ -725,32 +725,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "981 000 AED (268 767 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "40%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "1 550 000 AED (424 700 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/time_since_purchase_ico.webp",
                 "Время с покупки",
                 "18 месяца"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_increase_ico.webp",
                 "Прирост стоимости",
                 "569 000 AED (156 000 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "58%"
             ),
@@ -802,32 +802,32 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "865 800 AED (237 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "100%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "1 300 000 AED (356 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/time_since_purchase_ico.webp",
                 "Время с покупки",
                 "16 месяца"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/cost_increase_ico.webp",
                 "Прирост стоимости",
                 "434 200 AED"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/roi_ico.webp",
                 "ROI",
                 "50%"
             ),
@@ -879,22 +879,22 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "653 000 AED (178 900 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "100%"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "720 000 AED (356 200 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/discount_ico.webp",
                 "Дисконт от рыночной цены",
                 "67 000 AED, (18 360 $), 10,3%"
             ),
@@ -946,22 +946,22 @@ $cases_data = [
         ],
         [
             new Property(
-                "",
+                "/assets/images/cases/icons/price_ico.webp",
                 "Цена покупки",
                 "1 632 000 AED (447 100 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/funds_ico.webp",
                 "Свои средства",
                 "10%, 163 200 AED (44 700 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "1 820 000 AED (498 600 $)"
             ),
             new Property(
-                "",
+                "/assets/images/cases/icons/discount_ico.webp",
                 "Дисконт от рыночной цены",
                 "188 000 AED, (51 500 $), 11,5%"
             ),
