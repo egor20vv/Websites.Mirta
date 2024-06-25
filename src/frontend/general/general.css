@@ -101,6 +101,11 @@ a.caption {
 	line-height: var(--lh-caption);
 }
 
+.modal-text {
+	font-size: var(--size-footer);
+	line-height: var(--lh-footer);
+}
+
 .white-text {
 	color: var(--color-1);
 }

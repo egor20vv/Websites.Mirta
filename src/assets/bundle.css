@@ -104,6 +104,11 @@ a.caption {
 	line-height: var(--lh-caption);
 }
 
+.modal-text {
+	font-size: var(--size-footer);
+	line-height: var(--lh-footer);
+}
+
 .white-text {
 	color: var(--color-1);
 }
@@ -386,7 +391,7 @@ button:hover {
   \************************************************************************************************/
 .review_swiper__wrapper {
 	height: max-content;
-	transition: all 0.5s ease-in-out;
+	transition: all 0.3s ease-in-out;
 }
 
 .review_swiper__slide {
@@ -415,7 +420,7 @@ button:hover {
 }
 
 .review_swiper__slide.expanded {
-	max-height: 1400px;
+	height: 1400px;
 }
 
 .review_swiper__slide.expanded > p {
@@ -768,5 +773,20 @@ textarea:focus {
 /*!***************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/contact/contact.css ***!
   \***************************************************************************************/
+.contact_modal__content {
+	border: 2px solid var(--color-border);
+}
 
+.contact_modal__content hr {
+	background-color: var(--color-divider-content);
+}
+
+.contact_modal__content > .modal-header {
+	border: none;
+}
+
+.modal_contact__button {
+	width: 100px;
+	border: 1px solid var(--color-border);
+}
 

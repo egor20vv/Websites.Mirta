@@ -1,6 +1,6 @@
 .review_swiper__wrapper {
 	height: max-content;
-	transition: all 0.5s ease-in-out;
+	transition: all 0.3s ease-in-out;
 }
 
 .review_swiper__slide {
@@ -29,7 +29,7 @@
 }
 
 .review_swiper__slide.expanded {
-	max-height: 1400px;
+	height: 1400px;
 }
 
 .review_swiper__slide.expanded > p {
