@@ -1,6 +1,6 @@
 <?php
 
-require_once 'backend/models/Case.php';
+require_once BASE_PATH . '/backend/models/Case.php';
 
 $cases_header = "Несколько реальных кейсов";
 

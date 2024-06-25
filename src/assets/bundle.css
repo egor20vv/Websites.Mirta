@@ -803,3 +803,9 @@ textarea:focus {
 	border: 1px solid var(--color-border);
 }
 
+/*!***************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/project/project.css ***!
+  \***************************************************************************************/
+#projectModal .modal-header {
+    border-bottom-width: 0px;
+}
