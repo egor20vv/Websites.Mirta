@@ -36,7 +36,6 @@
                     <div id="projectExteriorItem" class="swiper-slide">  
                         <img src="" alt="">
                     </div>
-                    ...
                 </div>
 
                 <!-- If we need navigation buttons -->
