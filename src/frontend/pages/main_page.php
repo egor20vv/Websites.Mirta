@@ -3,7 +3,7 @@
 require_once 'frontend/template/page_generator.php';
 require_once 'assets/texts/text_assembly.php';
 
-get_head();
+get_head($header_text);
 ?>
 
 <!-- Main -->
@@ -17,5 +17,9 @@ get_head();
 
 <!-- Contact -->
 <?php require_once 'frontend/sections/contacts_section/index.php'; ?>
+
+<!-- Modals -->
+<?php require_once 'frontend/modal/privacy/privacy.php' ?>
+<?php require_once 'frontend/modal/contact/contact.php' ?>
 
 <?php get_footer() ?>

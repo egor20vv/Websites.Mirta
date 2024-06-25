@@ -9,3 +9,5 @@ require_once 'sections/cases_section.php';
 require_once 'sections/garantee_section.php';
 require_once 'sections/contacts_section.php';
 require_once 'sections/reviews_section.php';
+
+require_once 'modal/contact_modal.php';
