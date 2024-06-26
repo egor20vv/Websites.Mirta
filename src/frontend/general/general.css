@@ -3,6 +3,7 @@
 	/* Colors */
 	--color-1: #ffffff;
 	--color-2: #000000;
+	--color-3: #727272;
 	--color-error: #a34343;
 	/* Backgrounds */
 	--color-background: #f1f0ec;
@@ -82,7 +83,8 @@ h3 {
 }
 
 p,
-a {
+a,
+li {
 	font-family: var(--font-khula);
 	font-size: var(--size-text);
 	font-weight: 400;
@@ -90,13 +92,16 @@ a {
 }
 
 footer p,
-a {
+footer a,
+footer li,
+.text-footer {
 	font-size: var(--size-footer);
 	line-height: var(--lh-footer);
 }
 
 p.caption,
-a.caption {
+a.caption,
+li.caption {
 	font-size: var(--size-caption);
 	line-height: var(--lh-caption);
 }
@@ -108,6 +113,9 @@ a.caption {
 
 .white-text {
 	color: var(--color-1);
+}
+.gray-text {
+	color: var(--color-3);
 }
 
 .divider-main {
