@@ -74,80 +74,88 @@ class FormatterHandler {
 // 		Validators
 // =================================
 
+
+class GeneralRequiredValidator extends IValidator {
+	handle($el, isRequired) {
+		return true
+	}
+}
+
+
 class GeneralRequiredStringValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
 		return value.trim().length > 0
 	}
 }
 
 class NameLengthValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
-		return value.trim().length <= 62
+		return !isRequired && value == "" || value.trim().length <= 62
 	}
 }
 
 class EmailLengthValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
-		return value.trim().length <= 62
+		return !isRequired && value == "" || value.trim().length <= 62
 	}
 }
 
 class EmailFormatValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
 		let value = $el.val()
-		return emailPattern.test(value.trim())
+		return !isRequired && value == "" || emailPattern.test(value.trim())
 	}
 }
 
 class PhoneFormatValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		const rawFormat = $el.attr('placeholder')
 		const format = rawFormat.replace(/\d/g, '\\d')
 		const phonePattern = new RegExp(format)
 
 		const value = $el.val()
-		return phonePattern.test(value.trim())
+		return !isRequired && value == "" || phonePattern.test(value.trim())
 	}
 }
 
 class TelegramLengthValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
-		return value.trim().length <= 33
+		return !isRequired && value == "" || value.trim().length <= 33
 	}
 }
 
 class TelegramStartsWithAtValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
-		return value.trim().startsWith('@')
+		return !isRequired && value == "" || value.trim().startsWith('@')
 	}
 }
 
 class TelegramValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
 		const telegramPattern = /^[a-zA-Z][a-zA-Z0-9_]{4,31}$/
-		return telegramPattern.test(value.trim().substring(1))
+		return !isRequired && value == "" || telegramPattern.test(value.trim().substring(1))
 	}
 }
 
 class MessageLengthValidator extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.val()
 		// console.log(value)
-		return value.trim().length <= 125
+		return !isRequired && value == "" || value.trim().length <= 125
 	}
 }
 
 class ConsetValidation extends IValidator {
-	handle($el) {
+	handle($el, isRequired) {
 		let value = $el.prop('checked')
-		return value
+		return !isRequired || value
 	}
 }
 
@@ -166,10 +174,13 @@ class ValidatorHandler {
 
 	validate($element) {
 		const elementId = $element.get(0).id
-
+		
 		if (!this.validators[elementId]) {
 			return true
 		}
+		
+		const isRequired = Object.entries(this.validators[elementId]).some(validator => 
+			validator[1] instanceof GeneralRequiredStringValidator || validator[1] instanceof GeneralRequiredValidator)
 
 		let validationResult = true
 
@@ -178,7 +189,7 @@ class ValidatorHandler {
 		var isShowErrorOccurred = false
 
 		this.validators[elementId].forEach(function (validator) {
-			validationResult = validator.handle($element)
+			validationResult = validator.handle($element, isRequired)
 			if (!validationResult && !isShowErrorOccurred) {
 				isShowErrorOccurred = true
 				_this.showError($element, validator.error_type)
@@ -208,31 +219,18 @@ class ValidatorHandler {
 
 		$(errorElId).addClass('d-none')
 		if (!isShowErrorOccurred) {
-			$(errorElId)
-				.parent()
-				.parent()
-				.find('.contact_form__input')
-				.removeClass('contact_form__error_state')
-			$element
-				.parent()
-				.find('.contact_form_textarea__counter')
-				.removeClass('contact_form_textarea_error__counter')
+			$(errorElId).parent().parent().find('.contact_form__input').removeClass('contact_form__error_state')
+			$element.parent().find('.contact_form_textarea__counter').removeClass('contact_form_textarea_error__counter')
 		}
+
 	}
 
 	showError($element, error_type) {
 		const errorElId = '#' + $element.get(0).id + '-' + error_type
 
 		$(errorElId).removeClass('d-none')
-		$(errorElId)
-			.parent()
-			.parent()
-			.find('.contact_form__input')
-			.addClass('contact_form__error_state')
-		$element
-			.parent()
-			.find('.contact_form_textarea__counter')
-			.addClass('contact_form_textarea_error__counter')
+		$(errorElId).parent().parent().find('.contact_form__input').addClass('contact_form__error_state')
+		$element.parent().find('.contact_form_textarea__counter').addClass('contact_form_textarea_error__counter')
 	}
 }
 
@@ -287,7 +285,7 @@ class ApplicationSender {
 			url: '/backend/api/send_application.php',
 			data: formData,
 			success: function (response) {
-				if (response.success) {
+				if (JSON.parse(response).success) {
 					_this.redirect_to_result(1)
 				} else {
 					_this.redirect_to_result(0)
@@ -380,7 +378,7 @@ $(document).ready(function () {
 		new PhoneFormatValidator('phone_validate'),
 	])
 	validatorHandler.addValidators($('#contactsFieldTelegram'), [
-		new GeneralRequiredStringValidator('general_required'),
+		// new GeneralRequiredStringValidator('general_required'),
 		new TelegramLengthValidator('telegram_length'),
 		new TelegramStartsWithAtValidator('telegram_starts_with_at'),
 		new TelegramValidator('telegram_validate'),
@@ -389,6 +387,7 @@ $(document).ready(function () {
 		new MessageLengthValidator('message_length'),
 	])
 	validatorHandler.addValidators($('#contactsFieldConset'), [
+		new GeneralRequiredValidator('required'),
 		new ConsetValidation('conset_validate'),
 	])
 
@@ -434,7 +433,7 @@ $(document).ready(function () {
 			),
 			formatterHandler.format(
 				$('#contactsFieldPhone'),
-				$('#contactsFieldPhone').val()
+				$('#contactsFieldPhone').parent().find('.iti__selected-dial-code').html() + $('#contactsFieldPhone').val()
 			),
 			formatterHandler.format(
 				$('#contactsFieldTelegram'),

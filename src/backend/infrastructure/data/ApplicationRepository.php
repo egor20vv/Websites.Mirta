@@ -1,49 +1,44 @@
 <?php
 
-use PgSql\Connection;
-
-use function PHPSTORM_META\map;
-
 include_once __DIR__ . "/../../abstraction/IRepository.php";
 include_once __DIR__ . "/../../models/Application.php";
 
 
 class ApplicationRepository implements IRepository
 {
-    private $conn;
+    private $curl;
 
-    public function __construct(array $conn)
-    // public function __construct($db)
+    public function __construct(array $curl)
     {
-        $this->conn = $conn;
+        $this->curl = $curl;
     }
 
     public function save(Application $application) : bool
     {   
-        // Форматируем дату без времени
-        $submissionDate = date("d/m/Y H:i:s", time());
+        $data = [
+            "Token" => $this->curl['db_secret'],
+            "Dto" => json_encode([
+                "id" => $application->GetId(),
+                "name" => $application->GetName(),
+                "email" => $application->GetEmail(),
+                "phone" => $application->GetPhone(),
+                "telegram" => $application->GetTelegram(),
+                "message" => $application->GetMessage()
+            ])
+        ];
 
-        // Добавляем данные в массив для отправки
-        $form_data = array(
-            "CREATED" => $submissionDate,
-            "ID" => $application->GetId(),
-            "SOURCE" => $application->GetSource(),
-            "NAME" => $application->GetName(),
-            
-        );
-
-        $options = array(
-            'http' => array(
+        $options = [
+            'http' => [
+                'header' => $this->curl['header'],
                 'method' => 'POST',
-                'content' => json_encode($form_data),
-                'header' => $this->conn['header'],
-            ),
-        );
+                'content' => json_encode($data),
+            ]
+        ];
 
         $context = stream_context_create($options);
-        $response = file_get_contents($this->conn['url'], false, $context);
+        // $result = file_get_contents($this->curl['url'], false, $context);
+        var_dump($options);
 
-        return $response !== false;
-
+        return true;
     }
 }

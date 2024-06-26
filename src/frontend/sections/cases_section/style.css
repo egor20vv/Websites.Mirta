@@ -11,3 +11,11 @@
 .cases_section_background_image__wrapper img {
 	background-size: contain;
 }
+
+
+
+@media (max-width: 768px) {
+	.project_modal_content__wrapper .row {
+		text-align: justify!important;
+	}
+}

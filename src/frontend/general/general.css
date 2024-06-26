@@ -190,6 +190,7 @@ button:hover {
 
 @media (max-width: 992px) {
 	:root {
+		--size-text: 18px;
 		--size-h1: 50px;
 		--lh-h1: 68px;
 
@@ -208,8 +209,6 @@ button:hover {
 
 		--size-h3: 20px;
 		--lh-h3: 34px;
-
-		--size-text: 18px;
 	}
 }
 

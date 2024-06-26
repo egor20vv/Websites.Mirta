@@ -1,5 +1,6 @@
 :root {
     --swiper_height: 500px;
+    --swiper_max_height: 50vh;
 }
 
 .mb-10 {
@@ -16,6 +17,7 @@
 
 .project_modal_exterior_swiper__wrapper, .project_modal_interior_swiper__wrapper {
     height: var(--swiper_height);
+    max-height: var(--swiper_max_height);
 }
 
 .project_modal_exterior_swiper__wrapper .swiper-slide, .project_modal_interior_swiper__wrapper .swiper-slide {
@@ -63,6 +65,13 @@
     list-style: none;
 }
 
+.project_modal_properties__wrapper li {
+    flex: 0 1 241px;
+}
+.project_modal_property__item {
+    height: 100%;
+}
+
 
 .project_modal_property__svg {
     height: 40px;
@@ -78,4 +87,23 @@
     max-width: 100px;
     max-height: 100px;
     border-radius: 50%;
+}
+
+
+.project_modal_contact_us__wrapper button {
+    max-width: 245px;
+    height: 40px;
+}
+
+
+@media (max-width: 768px) {
+    .project_modal_properties__wrapper li {
+        flex: 0 1 140px;
+    }
+}
+
+@media (max-width: 576px) {
+    .project_modal_properties__wrapper li {
+        flex: 0 1 140px;
+    }
 }

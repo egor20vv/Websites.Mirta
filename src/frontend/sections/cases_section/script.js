@@ -2,27 +2,6 @@ $(document).ready(function () {
 
     const $projectModal = $('#projectModal');
 
-    
-    $(".cases_call_modal_button").click(function() {
-        const projectId =  $(this).attr('project-id')
-
-        // set content for the modal 
-        
-        $.ajax({
-            type: 'GET',
-            url: `/backend/api/get_appart_data.php?id=${projectId}`,
-            success: function (response) {                
-                setModalContent(JSON.parse(response))
-                openModal()
-            }
-        })
-    })
-
-    $projectModal.on("hidden.bs.modal", function () {
-        clearModalContent();
-    });
-
-
     const swiperBaseConfigs = {
         slidesPerView: "auto",
         spaceBetween: 10,
@@ -33,8 +12,45 @@ $(document).ready(function () {
         },
     };
 
-    const exteriorSwiper = new Swiper('.project_exterior_swiper', swiperBaseConfigs)
-    const interiorSwiper = new Swiper('.project_interior_swiper', swiperBaseConfigs)
+    var exteriorSwiper
+    var interiorSwiper
+
+    
+    $(".cases_call_modal_button").click(function() {
+        const projectId =  $(this).attr('project-id')
+
+        // set content for the modal 
+        
+        $.ajax({
+            type: 'GET',
+            url: `/backend/api/get_appart_data.php?id=${projectId}`,
+            success: function (response) {                
+                
+                setModalContent(JSON.parse(response))
+
+                initSwipers()
+                
+                openModal()
+                
+            }
+        })
+        // exteriorSwiper.update()
+        // interiorSwiper.update()
+    })
+
+    $projectModal.on("hidden.bs.modal", function () {
+        clearModalContent()
+    });
+
+
+
+    function initSwipers() {
+        if (exteriorSwiper) exteriorSwiper.destroy(true, true);
+        if (interiorSwiper) interiorSwiper.destroy(true, true);
+
+        exteriorSwiper = new Swiper('.project_exterior_swiper', swiperBaseConfigs);
+        interiorSwiper = new Swiper('.project_interior_swiper', swiperBaseConfigs);
+    }
 
 
     function setModalContent(content) {

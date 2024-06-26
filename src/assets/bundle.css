@@ -193,6 +193,7 @@ button:hover {
 
 @media (max-width: 992px) {
 	:root {
+		--size-text: 18px;
 		--size-h1: 50px;
 		--lh-h1: 68px;
 
@@ -211,8 +212,6 @@ button:hover {
 
 		--size-h3: 20px;
 		--lh-h3: 34px;
-
-		--size-text: 18px;
 	}
 }
 
@@ -407,6 +406,13 @@ button:hover {
 	background-size: contain;
 }
 
+
+
+@media (max-width: 768px) {
+	.project_modal_content__wrapper .row {
+		text-align: justify!important;
+	}
+}
 /*!************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/reviews_section/style.css ***!
   \************************************************************************************************/
@@ -816,6 +822,7 @@ textarea:focus {
   \***************************************************************************************/
 :root {
     --swiper_height: 500px;
+    --swiper_max_height: 50vh;
 }
 
 .mb-10 {
@@ -832,6 +839,7 @@ textarea:focus {
 
 .project_modal_exterior_swiper__wrapper, .project_modal_interior_swiper__wrapper {
     height: var(--swiper_height);
+    max-height: var(--swiper_max_height);
 }
 
 .project_modal_exterior_swiper__wrapper .swiper-slide, .project_modal_interior_swiper__wrapper .swiper-slide {
@@ -879,6 +887,13 @@ textarea:focus {
     list-style: none;
 }
 
+.project_modal_properties__wrapper li {
+    flex: 0 1 241px;
+}
+.project_modal_property__item {
+    height: 100%;
+}
+
 
 .project_modal_property__svg {
     height: 40px;
@@ -894,4 +909,23 @@ textarea:focus {
     max-width: 100px;
     max-height: 100px;
     border-radius: 50%;
+}
+
+
+.project_modal_contact_us__wrapper button {
+    max-width: 245px;
+    height: 40px;
+}
+
+
+@media (max-width: 768px) {
+    .project_modal_properties__wrapper li {
+        flex: 0 1 140px;
+    }
+}
+
+@media (max-width: 576px) {
+    .project_modal_properties__wrapper li {
+        flex: 0 1 140px;
+    }
 }
