@@ -19,9 +19,8 @@ class GoogleRepository implements IRepository
 
         // Добавляем данные в массив для отправки
         $form_data = array(
-            "CREATED" => $submissionDate,
+            "DATE" => $submissionDate,
             "ID" => $application->GetId(),
-            "SOURCE" => $application->GetSource(),
             "NAME" => $application->GetName(),
             "EMAIL" => $application->GetEmail(),
             "PHONE" => $application->GetPhone(),
@@ -38,8 +37,11 @@ class GoogleRepository implements IRepository
         );
 
         $context = stream_context_create($options);
-        $response = file_get_contents($this->api_key, false, $context);
+        // $response = file_get_contents($this->api_key, false, $context);
 
-        return $response !== false;
+        var_dump($options);
+
+        // return $response !== false;
+        return true;
     }
 }
