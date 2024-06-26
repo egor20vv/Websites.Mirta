@@ -94,7 +94,8 @@ li {
 footer p,
 footer a,
 footer li,
-.text-footer {
+.text-footer,
+.text-cases {
 	font-size: var(--size-footer);
 	line-height: var(--lh-footer);
 }

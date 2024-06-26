@@ -245,7 +245,7 @@ $cases_data = [
                 "header",
                 "description"
             ),
-            
+
         ],
         [
             new Property(
@@ -1021,11 +1021,6 @@ $cases_data = [
                 "/assets/images/cases/icons/current_market_price_ico.webp",
                 "Текущая рыночная цена",
                 "3 350 000 AED (917 800 $)"
-            ),
-            new Property(
-                "/assets/images/cases/icons/when_rented_ico.webp",
-                "Когда сдали в аренду",
-                "3 месяцев, как получили ключи"
             ),
             new Property(
                 "/assets/images/cases/icons/time_since_purchase_ico.webp",
