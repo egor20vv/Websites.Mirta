@@ -23,17 +23,67 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/1/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/exterior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/exterior/8.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/1/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/9.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/10.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/11.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/1/interior/12.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -100,17 +150,68 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/2/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/exterior/4.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/2/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/8.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/9.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/10.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/11.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/2/interior/12.webp",
+                "header",
+                "description"
+            ),
+            
         ],
         [
             new Property(
@@ -177,17 +278,47 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/3/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/exterior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/exterior/5.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/3/interior/6.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/3/interior/8.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -254,17 +385,62 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/4/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/exterior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/exterior/7.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/4/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/interior/8.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/interior/9.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/interior/10.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/4/interior/11.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -331,17 +507,67 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/5/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/exterior/4.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/5/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/8.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/9.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/10.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/11.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/5/interior/12.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -408,17 +634,47 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/6/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/exterior/4.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/6/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/6/interior/8.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -480,17 +736,42 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/7/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/7/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/7/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/7/exterior/7.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/7/interior/4.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/7/interior/5.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/7/interior/6.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -552,17 +833,47 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/8/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/exterior/2.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/8/interior/3.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/interior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/interior/5.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/8/interior/8.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -624,17 +935,42 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/9/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/9/exterior/3.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/9/interior/2.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/9/interior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/9/interior/5.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/9/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/9/interior/7.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -711,17 +1047,32 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/10/exterior/3.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/10/exterior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/10/exterior/5.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/10/interior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/10/interior/2.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -788,17 +1139,42 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/11/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/11/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/11/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/11/exterior/7.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/11/interior/4.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/11/interior/5.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/11/interior/6.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -865,17 +1241,47 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/12/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/exterior/4.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/exterior/5.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/12/interior/6.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/12/interior/8.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
@@ -932,17 +1338,52 @@ $cases_data = [
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/13/exterior/1.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/exterior/2.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/exterior/3.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/exterior/4.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new AlbumItem(
-                "img",
+                "/assets/images/projects/13/interior/5.webp",
                 "header",
                 "description"
-            )
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/interior/6.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/interior/7.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/interior/8.webp",
+                "header",
+                "description"
+            ),
+            new AlbumItem(
+                "/assets/images/projects/13/interior/9.webp",
+                "header",
+                "description"
+            ),
         ],
         [
             new Property(
