@@ -12,29 +12,29 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        
-        <div class="project_modal_head__wrapper">
+
+        <div class="project_modal_head__wrapper ps-5 mb-5">
             <h2 id="projectName"></h2>
 
-            <p class="text-gray" id="projectDescription"></p>
+            <p class="gray-text" id="projectDescription"></p>
         </div>
         
 
-        <div class="project_modal_description__wrapper">
-            <div class="project_model_description__item" id="projectDescriptionItem">
+        <div class="project_modal_description__wrapper d-flex mb-5 ps-5">
+            <div class="project_model_description__item me-5" id="projectDescriptionItem">
                 <h3></h3>
-                <p class="text-gray modal-text"></p>
+                <p class="gray-text modal-text"></p>
             </div>
         </div>
 
 
-        <div class="project_modal_exterior_swiper__wrapper">
+        <div class="project_modal_exterior_swiper__wrapper project_modal_underliner_left">
 
-            <div class="project_exterior_swiper">
+            <div class="project_exterior_swiper h-100">
                 <div class="swiper-wrapper">
                     <!-- Slides -->
                     <div id="projectExteriorItem" class="swiper-slide">  
-                        <img src="" alt="">
+                        <img class="h-100" src="" alt="">
                     </div>
                 </div>
 
@@ -46,10 +46,10 @@
         </div>
 
 
-        <div class="project_modal_properties__wrapper">
-            <ul>
-                <li id="projectPropertyItem">
-                    <div class="project_modal_property__item">
+        <div class="project_modal_properties__wrapper mb-5">
+            <ul class="ps-0 d-flex flex-wrap justify-content-evenly">
+                <li id="projectPropertyItem" class="me-5">
+                    <div class="project_modal_property__item d-flex flex-column align-items-center">
                         <img class="project_modal_property__svg">
 
                         <p class="project_modal_property__title"></p>
@@ -63,25 +63,30 @@
         
         <div class="project_modal_content__wrapper">
             <div id="projectContentItem" class="project_modal_content__item">
-                <img src="" alt="">
+                
+                <div class="row">
+                    <div class="col-5">
+                        <img class="w-100" src="" alt="">
+                    </div>
+                    <div class="col-7">
+                        <div class="project_modal_content_text__wrapper pt-3">
+                            <h3 class="project_modal_content__title mb-4"></h3>
 
-                <div class="project_modal_content_text__wrapper">
-                    <p class="project_modal_content__title"></p>
-
-                    <div class="project_modal_content__body__wrapper"></div>
+                            <div class="project_modal_content__body__wrapper text-footer"></div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
 
-        <div class="project_modal_interior_swiper__wrapper">
-            <div class="project_interior_swiper">
+        <div class="project_modal_interior_swiper__wrapper project_modal_underliner_left">
+            <div class="project_interior_swiper h-100">
                 <div class="swiper-wrapper">
                     <!-- Slides -->
                     <div id="projectInteriorItem" class="swiper-slide">  
-                        <img src="" alt="">
+                        <img class="h-100" src="" alt="">
                     </div>
-                    ...
                 </div>
 
                 <!-- If we need navigation buttons -->
@@ -91,22 +96,27 @@
         </div>
 
 
-        <div class="project_modal_contact_us__wrapper">
+        <div class="project_modal_contact_us__wrapper d-flex justify-content-between mb-5">
             <p><?=$project_modal_contact_us_text?></p>
             
-            <button><?=$project_modal_contact_us_button_text?></button>
+            <button class="px-5"><?=$project_modal_contact_us_button_text?></button>
         </div>
 
 
-        <div id="projectComment" class="project_modal_comment__wrapper">
-            <div class="project_modal_comment_info__wrapper">
-                <img src="" alt="">
-                <h3></h3>
-                <p></p>
-            </div>
-
-            <div class="project_modal_comment_comment__wrapper">
-                <p></p>
+        <div id="projectComment" class="project_modal_comment__wrapper px-5 py-4 mb-5">
+            <div class="row">
+                <div class="col-4">
+                    <div class="project_modal_comment_info__wrapper d-flex flex-column">
+                        <img src="" alt="">
+                        <h3></h3>
+                        <p></p>
+                    </div>
+                </div>
+                <div class="col-8">
+                    <div class="project_modal_comment_comment__wrapper">
+                        <p class="pt-4"></p>
+                    </div>
+                </div>
             </div>
         </div>
 

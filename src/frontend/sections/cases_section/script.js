@@ -13,23 +13,34 @@ $(document).ready(function () {
             url: `/backend/api/get_appart_data.php?id=${projectId}`,
             success: function (response) {                
                 setModalContent(JSON.parse(response))
-
                 openModal()
-
-            },
-            // error: function (response) {
-            // },
-            // complete: function () {
-            // }
+            }
         })
-
     })
+
+    $projectModal.on("hidden.bs.modal", function () {
+        clearModalContent();
+    });
+
+
+    const swiperBaseConfigs = {
+        slidesPerView: "auto",
+        spaceBetween: 10,
+        loop: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+    };
+
+    const exteriorSwiper = new Swiper('.project_exterior_swiper', swiperBaseConfigs)
+    const interiorSwiper = new Swiper('.project_interior_swiper', swiperBaseConfigs)
 
 
     function setModalContent(content) {
 
-        setContent('projectName', content.title);
-        setContent('projectDescription', content.description);
+        setContent('#projectName', content.title);
+        setContent('#projectDescription', content.description);
 
         multiplyItemsAndFill('#projectDescriptionItem', content.briefs.length, function ($item, index) {
             const $h3 = $item.find('h3')
@@ -45,52 +56,64 @@ $(document).ready(function () {
             setImage($img, content.exterior[index].imageLink)
         })
 
-        multiplyItemsAndFill('#projectInteriorItem', content.exterior.length, function ($item, index) {
+        multiplyItemsAndFill('#projectInteriorItem', content.interior.length, function ($item, index) {
             const $img = $item.find('img')
 
-            setImage($img, content.exterior[index].imageLink)
+            setImage($img, content.interior[index].imageLink)
         })
 
         multiplyItemsAndFill('#projectPropertyItem', content.properties.length, function ($item, index) {
-            const $img = $item.find('img')
+            const $img = $item.find('.project_modal_property__svg')
             const $title = $item.find('.project_modal_property__title')
             const $value = $item.find('.project_modal_property__value')
 
-            setImage($img, content.properties[index].imageLink, content.properties[index].header)
-            setContent($title, content.properties[index].header)
+            setImage($img, content.properties[index].svgLink, content.properties[index].header)
+            setContent($title, content.properties[index].title)
             setContent($value, content.properties[index].value)
         })
 
         multiplyItemsAndFill('#projectContentItem', content.content.length, function ($item, index) {
+            // const underline_kind = (index % 2 === 0) ? '.project_modal_underliner_left' : '.project_modal_underliner_right'
+
             const $img = $item.find('img')
             const $title = $item.find('.project_modal_content__title')
             const $body = $item.find('.project_modal_content__body__wrapper')
+            const $row = $item.find('.row')
+
+            if (index % 2 === 0) {
+                $item.addClass('project_modal_underliner_right')
+                $row.addClass('flex-row-reverse')
+            }
+            else {
+                $item.addClass('project_modal_underliner_left')
+                $row.addClass('text-end')
+            }
 
             setImage($img, content.content[index].imageLink, content.content[index].title)
             setContent($title, content.content[index].title)
             setContent($body, content.content[index].body)
         })
 
-        const maleSrc = "";
-        const femaleSrc = "";
+        const maleSrc = "/assets/images/comment_1.webp";
+        const femaleSrc = "/assets/images/comment_2.webp";
 
-        multiplyItemsAndFill('#projectComment', 1, function ($item, index) {
-            const $img = $item.find(".project_modal_comment_info__wrapper img")
-            const $name = $item.find('.project_modal_comment_info__wrapper h3')
-            const $info = $item.find('.project_modal_comment_info__wrapper p')
-            const $feedback = $item.find('project_modal_comment_comment__wrapper p')
-
-            setImage($img, content.review.isMale ? maleSrc : femaleSrc, content.review.name)
-            setContent($name, content.review.name)
-            setContent($info, `${content.review.age}, ${content.review.placement}`)
-            setContent($feedback, content.review.feedback)
-        })
-
-
+        setImage(".project_modal_comment_info__wrapper img", content.review.isMale ? maleSrc : femaleSrc, content.review.name)
+        setContent(".project_modal_comment_info__wrapper h3", content.review.name)
+        setContent(".project_modal_comment_info__wrapper p", `${content.review.age}, ${content.review.placement}`)
+        setContent(".project_modal_comment_comment__wrapper p", content.review.feedback)
     }
 
     function openModal() {
         $projectModal.modal('show')
+    }
+
+
+    function clearModalContent() {
+        removeMultiplies('#projectDescriptionItem')
+        removeMultiplies('#projectExteriorItem')
+        removeMultiplies('#projectInteriorItem')
+        removeMultiplies('#projectPropertyItem')
+        removeMultiplies('#projectContentItem')
     }
 
 
@@ -120,7 +143,12 @@ $(document).ready(function () {
             lambda($currentElement, i)
         }
         
-        $baseElement.remove()
+        $baseElement.addClass('d-none')
+    }
+
+    function removeMultiplies(itemName) {
+        $projectModal.find(itemName).parent().children().not('.d-none').remove()
+        $projectModal.find(itemName).removeClass('d-none')
     }
 
 })
