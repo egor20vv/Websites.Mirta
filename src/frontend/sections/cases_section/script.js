@@ -5,7 +5,7 @@ $(document).ready(function () {
     const swiperBaseConfigs = {
         slidesPerView: "auto",
         spaceBetween: 10,
-        loop: true,
+        // loop: true,
         navigation: {
             nextEl: '.swiper-button-next',
             prevEl: '.swiper-button-prev',
@@ -92,6 +92,8 @@ $(document).ready(function () {
 
             setHref($a, content.exterior[index].imageLink)
             setImage($img, content.exterior[index].imageLink)
+        }, function ($baseElement) {
+            $baseElement.find('a').removeClass('glightbox')
         })
 
         multiplyItemsAndFill('#projectInteriorItem', content.interior.length, function ($item, index) {
@@ -100,6 +102,8 @@ $(document).ready(function () {
 
             setHref($a, content.interior[index].imageLink)
             setImage($img, content.interior[index].imageLink)
+        }, function ($baseElement) {
+            $baseElement.find('a').removeClass('glightbox')
         })
 
         multiplyItemsAndFill('#projectPropertyItem', content.properties.length, function ($item, index) {
@@ -150,8 +154,12 @@ $(document).ready(function () {
 
     function clearModalContent() {
         removeMultiplies('#projectDescriptionItem')
-        removeMultiplies('#projectExteriorItem')
-        removeMultiplies('#projectInteriorItem')
+        removeMultiplies('#projectExteriorItem', function ($baseElement) {
+            $baseElement.find('a').addClass('glightbox')
+        })
+        removeMultiplies('#projectInteriorItem', function ($baseElement) {
+            $baseElement.find('a').addClass('glightbox')
+        })
         removeMultiplies('#projectPropertyItem')
         removeMultiplies('#projectContentItem')
     }
@@ -178,7 +186,7 @@ $(document).ready(function () {
         itemName.attr('href', href)
     }
 
-    function multiplyItemsAndFill(itemName, count, lambda) {
+    function multiplyItemsAndFill(itemName, count, lambda, baseElementAffectLambda = null) {
         const $baseElement = $projectModal.find(itemName)
         const $parentElement = $baseElement.parent()
 
@@ -191,11 +199,17 @@ $(document).ready(function () {
         }
         
         $baseElement.addClass('d-none')
+        if (baseElementAffectLambda) {
+            baseElementAffectLambda($baseElement)
+        }
     }
 
-    function removeMultiplies(itemName) {
+    function removeMultiplies(itemName, baseElementAffectLambda = null) {
         $projectModal.find(itemName).parent().children().not('.d-none').remove()
         $projectModal.find(itemName).removeClass('d-none')
+        if (isLightbox) {
+            baseElementAffectLambda($projectModal.find(itemName))
+        }
     }
 
 })

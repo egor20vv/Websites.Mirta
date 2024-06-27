@@ -89,8 +89,11 @@
                 <div class="project_interior_swiper h-100">
                     <div class="swiper-wrapper">
                         <!-- Slides -->
-                        <div id="projectInteriorItem" class="swiper-slide">  
-                            <img class="h-100" src="" alt="">
+                        <div id="projectInteriorItem" class="swiper-slide">
+                            <a href="" class="glightbox" data-gallery="gallery2">
+                                <img class="h-100" src="" alt="">    
+                            </a>
+                            <!-- <img class="h-100" src="" alt=""> -->
                         </div>
                     </div>
 
