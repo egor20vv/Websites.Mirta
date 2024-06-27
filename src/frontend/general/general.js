@@ -1,3 +1,13 @@
 $(document).ready(function () {
-	console.log('General JS logic is working')
+	AOS.init({
+		disable: 'mobile',
+		once: true,
+	})
+
+	AOS.init({
+		disable: function () {
+			var maxWidth = 768
+			return window.innerWidth < maxWidth
+		},
+	})
 })
