@@ -3,7 +3,7 @@
   <div class="container">
     <div class="row">
       <div class="col">
-        <h2><?= $cases_header ?></h2>
+        <h2 data-aos="fade-right"><?= $cases_header ?></h2>
       </div>
     </div>
   </div>
@@ -11,9 +11,9 @@
   <?php
   foreach ($cases_data as $key => $value) {
   ?>
-    <div class="cases_section__wrapper">
+    <div class="cases_section__wrapper" data-aos="fade-up">
       <div class="cases_section_background_image__wrapper w-100 h-100">
-        <img class="h-100" src="<?= $value->background ?>" alt="<?= $value->title ?>">
+        <img src="<?= $value->background ?>" alt="<?= $value->title ?>">
       </div>
 
       <div class="container py-5 h-100">
@@ -52,11 +52,11 @@
 
                 <div class="cases_section_card_property__wrapper d-flex flex-column justify-content-between mb-4 text-center">
                   <div class="d-flex flex-column justify-content-center align-items-center">
-                    <div class="cases_section_card_property_image__wrapper">
+                    <div class="cases_section_card_property_image__wrapper mb-2" data-aos="flip-right">
                       <img src="<?= $property->svgLink ?>" alt="<?= $property->title ?>">
                     </div>
                     <div class="cases_section_card_property_title__wrapper">
-                      <p><?= $property->title ?></p>
+                      <p class="mb-0"><?= $property->title ?></p>
                     </div>
                   </div>
                   <div class="cases_section_card_property_value__wrapper text-center">
@@ -95,7 +95,7 @@
             }
             ?>
           </div>
-          <div class="col-12 col-md-4 d-flex justify-content-md-end justify-content-center align-items-center">
+          <div class="col-12 col-md-4 d-flex justify-content-md-end justify-content-center align-items-center" data-aos="fade-up-left">
             <button class="cases_call_modal_button px-5 py-2" project-id="<?= $value->id ?>"><?= $cases_button ?></button>
           </div>
         </div>
