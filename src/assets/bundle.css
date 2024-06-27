@@ -228,6 +228,8 @@ button:hover {
 
 		--size-text: 16px;
 		--lh-p: 26px;
+
+		--size-footer: 14px;
 	}
 }
 
@@ -444,6 +446,34 @@ button:hover {
 	}
 }
 
+
+@media (max-width: 576px) {
+	#projectModal .modal-body {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.cases_section_card_property__wrapper {
+		flex: 0 1 108px;
+	}
+	.cases_section_card_property_image__wrapper img {
+		height: 30px;
+	}
+
+	.project_modal_content__item {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.project_modal_content__title {
+		text-align: center;
+	}
+
+	.project_modal_comment__wrapper {
+		margin-left: 10px;
+   	 	margin-right: 10px;
+	}
+}
 /*!************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/sections/reviews_section/style.css ***!
   \************************************************************************************************/
@@ -699,7 +729,7 @@ textarea:focus {
 @media (max-width: 578px) {
 	.contact_form__button {
 		width: 75%;
-		min-width: 210px;
+		min-width: 190px;
 	}
 
 	.footer_item_svg__wrapper svg {
@@ -773,21 +803,61 @@ textarea:focus {
 /*!******************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/components/fixed_button/fixed_button.css ***!
   \******************************************************************************************************/
+:root {
+	--fixed-button-width: 100px;
+	--fixed-button-image-width: 80%;
+	--fixed-button-right: 50px;
+	--fixed-button-bottom: 10px;
+}
+
 .fixed_button__wrapper {
 	position: fixed;
 
-	bottom: 10px;
-	right: 50px;
+	bottom: var(--fixed-button-bottom);
+	right: var(--fixed-button-right);
 
-	width: 100px;
-	height: 100px;
+	width: var(--fixed-button-width);
+	height: var(--fixed-button-width);
 
 	background-color: var(--color-button-fixed);
   
-	z-index: 10;
+	z-index: 2000;
 	border-radius: 50%;
 }
 
+
+.fixed_button__wrapper img {
+	width: var(--fixed-button-image-width);
+    height: auto;
+}
+
+@media (max-width: 992px) {
+	:root{
+		--fixed-button-right: 40px;
+		--fixed-button-bottom: 13px;
+		--fixed-button-image-width: 83%;
+		--fixed-button-width: 90px;
+	}
+}
+
+@media (max-width: 768px) {
+	:root{
+		--fixed-button-right: 30px;
+		--fixed-button-bottom: 16px;
+		--fixed-button-image-width: 86%;
+		--fixed-button-width: 80px;
+	}
+}
+
+@media (max-width: 576px) {
+	:root{
+		--fixed-button-right: 20px;
+		--fixed-button-bottom: 20px;
+		--fixed-button-image-width: 90%;
+		--fixed-button-width: 70px;
+	}
+
+}
 /*!***************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/privacy/privacy.css ***!
   \***************************************************************************************/
@@ -957,6 +1027,9 @@ textarea:focus {
 
 @media (max-width: 576px) {
     .project_modal_properties__wrapper li {
-        flex: 0 1 140px;
+        flex: 1 1 100px;
+    }
+    .project_modal_property__svg {
+        height: 30px;
     }
 }

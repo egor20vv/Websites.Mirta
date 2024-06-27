@@ -101,7 +101,7 @@
         <div class="project_modal_contact_us__wrapper d-flex justify-content-md-between align-items-md-start align-items-center flex-md-row flex-column text-md-start text-center mb-5">
             <p><?=$project_modal_contact_us_text?></p>
             
-            <button class="px-5"><?=$project_modal_contact_us_button_text?></button>
+            <button data-bs-toggle="modal" data-bs-target="#contactModal" class="px-5"><?=$project_modal_contact_us_button_text?></button>
         </div>
 
 

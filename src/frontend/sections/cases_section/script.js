@@ -15,8 +15,20 @@ $(document).ready(function () {
     var exteriorSwiper
     var interiorSwiper
 
+    var openedProject = null;
+
+    $('#contactModal').on("hidden.bs.modal", function () {
+        if (openedProject !== null) {
+            openedProject.click()
+            openedProject = null
+        }
+    });
     
     $(".cases_call_modal_button").click(function() {
+
+        openedProject = $(this)
+
+
         const projectId =  $(this).attr('project-id')
 
         // set content for the modal 
