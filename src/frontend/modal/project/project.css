@@ -104,6 +104,9 @@
 
 @media (max-width: 576px) {
     .project_modal_properties__wrapper li {
-        flex: 0 1 140px;
+        flex: 1 1 100px;
+    }
+    .project_modal_property__svg {
+        height: 30px;
     }
 }

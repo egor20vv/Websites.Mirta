@@ -181,7 +181,7 @@ textarea:focus {
 @media (max-width: 578px) {
 	.contact_form__button {
 		width: 75%;
-		min-width: 210px;
+		min-width: 190px;
 	}
 
 	.footer_item_svg__wrapper svg {
