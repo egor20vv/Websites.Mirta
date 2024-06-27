@@ -9,7 +9,8 @@
 }
 
 .cases_section_background_image__wrapper img {
-	background-size: cover;
+	background-size: contain;
+	width: 100%;
 }
 
 .preview_image {
@@ -22,6 +23,13 @@
 
 .cases_section_card_property__wrapper.last {
 	flex: content;
+}
+
+@media (max-width: 1399px) {
+	.cases_section_background_image__wrapper img {
+		background-size: contain;
+		height: 100%;
+	}
 }
 
 @media (max-width: 992px) {
@@ -49,7 +57,6 @@
 	}
 }
 
-
 @media (max-width: 576px) {
 	#projectModal .modal-body {
 		padding-left: 0;
@@ -74,6 +81,6 @@
 
 	.project_modal_comment__wrapper {
 		margin-left: 10px;
-   	 	margin-right: 10px;
+		margin-right: 10px;
 	}
 }

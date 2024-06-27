@@ -13,7 +13,7 @@
   ?>
     <div class="cases_section__wrapper">
       <div class="cases_section_background_image__wrapper w-100 h-100">
-        <img class="h-100" src="<?= $value->background ?>" alt="<?= $value->title ?>">
+        <img src="<?= $value->background ?>" alt="<?= $value->title ?>">
       </div>
 
       <div class="container py-5 h-100">
