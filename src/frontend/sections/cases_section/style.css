@@ -48,3 +48,32 @@
 		background-position: center;
 	}
 }
+
+
+@media (max-width: 576px) {
+	#projectModal .modal-body {
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.cases_section_card_property__wrapper {
+		flex: 0 1 108px;
+	}
+	.cases_section_card_property_image__wrapper img {
+		height: 30px;
+	}
+
+	.project_modal_content__item {
+		padding-left: 10px;
+		padding-right: 10px;
+	}
+
+	.project_modal_content__title {
+		text-align: center;
+	}
+
+	.project_modal_comment__wrapper {
+		margin-left: 10px;
+   	 	margin-right: 10px;
+	}
+}
