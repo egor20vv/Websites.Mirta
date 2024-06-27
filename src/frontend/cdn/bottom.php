@@ -10,5 +10,8 @@
 <!-- AOS -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
+<!-- LightBox -->
+<script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+
 <!-- Own scripts -->
 <script defer src="./assets/bundle.js?ver=1.0"></script>

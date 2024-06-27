@@ -17,6 +17,8 @@ $(document).ready(function () {
 
     var openedProject = null;
 
+    var lightbox
+
     $('#contactModal').on("hidden.bs.modal", function () {
         if (openedProject !== null) {
             openedProject.click()
@@ -59,9 +61,15 @@ $(document).ready(function () {
     function initSwipers() {
         if (exteriorSwiper) exteriorSwiper.destroy(true, true);
         if (interiorSwiper) interiorSwiper.destroy(true, true);
+        if (lightbox) lightbox.destroy();
 
         exteriorSwiper = new Swiper('.project_exterior_swiper', swiperBaseConfigs);
         interiorSwiper = new Swiper('.project_interior_swiper', swiperBaseConfigs);
+        lightbox = GLightbox({
+            selector: '.glightbox',
+            touchNavigation: true,
+            loop: true,
+        });
     }
 
 
@@ -80,13 +88,17 @@ $(document).ready(function () {
 
         multiplyItemsAndFill('#projectExteriorItem', content.exterior.length, function ($item, index) {
             const $img = $item.find('img')
+            const $a = $item.find('a')
 
+            setHref($a, content.exterior[index].imageLink)
             setImage($img, content.exterior[index].imageLink)
         })
 
         multiplyItemsAndFill('#projectInteriorItem', content.interior.length, function ($item, index) {
             const $img = $item.find('img')
+            const $a = $item.find('a')
 
+            setHref($a, content.interior[index].imageLink)
             setImage($img, content.interior[index].imageLink)
         })
 
@@ -157,6 +169,13 @@ $(document).ready(function () {
             itemName = $projectModal.find(itemName)
         }
         itemName.attr('src', src).attr('alt', alt)
+    }
+
+    function setHref(itemName, href) {
+        if (!(itemName instanceof String)) {
+            itemName = $projectModal.find(itemName)
+        }
+        itemName.attr('href', href)
     }
 
     function multiplyItemsAndFill(itemName, count, lambda) {
