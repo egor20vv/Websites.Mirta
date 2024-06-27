@@ -7,73 +7,73 @@
       </div>
       <div class="modal-body modal-dialog-scrollable">
         <div>
-          <h3>Who we are</h3>
+          <h3>О нас</h3>
           <p>
-            Our website address is: https://mirta.ae.
+          Адрес нашего сайта: https://mirta.ae.
           </p>
 
-          <h3>Comments</h3>
+          <h3>Комментарии</h3>
           <p>
-            When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection.
-          </p>
-
-          <p>
-            An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.
-          </p>
-
-          <h3>Media</h3>
-          <p>
-            If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website.
-          </p>
-
-          <h3>Cookies</h3>
-          <p>
-            If you leave a comment on our site you may opt-in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year.
+          Когда посетители оставляют комментарии на сайте, мы собираем данные, показанные в форме комментариев, а также IP-адрес посетителя и строку пользовательского агента браузера, чтобы помочь в обнаружении спама.
           </p>
 
           <p>
-            If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser.
+          Анонимизированная строка, созданная на основе вашего адреса электронной почты (также называемая хешем), может быть предоставлена ​​службе Gravatar, чтобы проверить, используете ли вы ее. Политика конфиденциальности сервиса Gravatar доступна здесь: https://automattic.com/privacy/. После одобрения вашего комментария изображение вашего профиля станет общедоступным в контексте вашего комментария.
+          </p>
+
+          <h3>Медиа</h3>
+          <p>
+          Если вы загружаете изображения на веб-сайт, вам следует избегать загрузки изображений со встроенными данными о местоположении (EXIF GPS). Посетители веб-сайта могут загружать и извлекать любые данные о местоположении из изображений на веб-сайте.
+          </p>
+
+          <h3>Файлы cookie</h3>
+          <p>
+          Если вы оставляете комментарий на нашем сайте, вы можете дать согласие на сохранение своего имени, адреса электронной почты и веб-сайта в файлах cookie. Это сделано для вашего удобства, чтобы вам не приходилось снова вводить свои данные, когда вы оставляете следующий комментарий. Эти файлы cookie будут храниться в течение одного года.
           </p>
 
           <p>
-            When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select «Remember Me», your login will persist for two weeks. If you log out of your account, the login cookies will be removed.
+          Если вы посетите нашу страницу входа в систему, мы установим временный файл cookie, чтобы определить, принимает ли ваш браузер файлы cookie. Этот файл cookie не содержит личных данных и удаляется при закрытии браузера.
           </p>
 
           <p>
-            If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day.
-          </p>
-
-          <h3>Embedded content from other websites</h3>
-          <p>
-            Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website.
+          Когда вы входите в систему, мы также устанавливаем несколько файлов cookie для сохранения вашей информации для входа и выбора экрана. Файлы cookie для входа хранятся в течение двух дней, а файлы cookie параметров экрана — в течение года. Если вы выберете «Запомнить меня», ваш логин сохранится в течение двух недель. Если вы выйдете из своей учетной записи, файлы cookie для входа будут удалены.
           </p>
 
           <p>
-            These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website.
+          Если вы редактируете или публикуете статью, в вашем браузере будет сохранен дополнительный файл cookie. Этот файл cookie не содержит личных данных и просто указывает идентификатор публикации статьи, которую вы только что отредактировали. Срок действия истекает через 1 день.
           </p>
 
-          <h3>Who we share your data with</h3>
+          <h3>Встроенный контент с других веб-сайтов</h3>
           <p>
-            If you request a password reset, your IP address will be included in the reset email.
-          </p>
-
-          <h3>How long we retain your data</h3>
-          <p>
-            If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognize and approve any follow-up comments automatically instead of holding them in a moderation queue.
+          Статьи на этом сайте могут включать встроенный контент (например, видео, изображения, статьи и т. д.). Встроенный контент с других веб-сайтов ведет себя точно так же, как если бы посетитель посетил другой веб-сайт.
           </p>
 
           <p>
-            For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information.
+          Эти веб-сайты могут собирать данные о вас, использовать файлы cookie, встраивать дополнительное стороннее отслеживание и отслеживать ваше взаимодействие с этим встроенным контентом, включая отслеживание вашего взаимодействия со встроенным контентом, если у вас есть учетная запись и вы вошли на этот веб-сайт.
           </p>
 
-          <h3>What rights you have over your data</h3>
+          <h3>Кому мы передаем ваши данные</h3>
           <p>
-            If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes.
+          Если вы запросите сброс пароля, ваш IP-адрес будет включен в электронное письмо для сброса пароля.
           </p>
 
-          <h3>Where your data is sent</h3>
+          <h3>Как долго мы храним ваши данные</h3>
           <p>
-            Visitor comments may be checked through an automated spam detection service.
+          Если вы оставляете комментарий, комментарий и его метаданные сохраняются на неопределенный срок. Это сделано для того, чтобы мы могли автоматически распознавать и одобрять любые последующие комментарии, а не держать их в очереди на модерацию.
+          </p>
+
+          <p>
+          Для пользователей, которые регистрируются на нашем веб-сайте (если таковые имеются), мы также сохраняем личную информацию, которую они предоставляют, в своем профиле пользователя. Все пользователи могут просматривать, редактировать или удалять свою личную информацию в любое время (за исключением того, что они не могут изменить свое имя пользователя). Администраторы веб-сайта также могут просматривать и редактировать эту информацию.
+          </p>
+
+          <h3>Какие права вы имеете на свои данные</h3>
+          <p>
+          Если у вас есть учетная запись на этом сайте или вы оставили комментарии, вы можете запросить экспортированный файл личных данных, которые мы храним о вас, включая любые данные, которые вы нам предоставили. Вы также можете потребовать, чтобы мы удалили все личные данные, которые мы храним о вас. Сюда не входят данные, которые мы обязаны хранить в административных, юридических целях или целях безопасности.
+          </p>
+
+          <h3>Куда отправляются ваши данные</h3>
+          <p>
+          Комментарии посетителей могут быть проверены с помощью автоматической службы обнаружения спама.
           </p>
         </div>
       </div>

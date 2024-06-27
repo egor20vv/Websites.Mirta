@@ -11,7 +11,7 @@
 #projectModal .modal-header {
     border-bottom-width: 0px;
 }
-#projectModal .modal-body {
+#projectModal .container {
     overflow-x: hidden;
 }
 

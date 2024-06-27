@@ -57,4 +57,8 @@ $(document).ready(function () {
         subtree: true,  // Observe the entire subtree (including text nodes)
         characterData: true // Observe changes to the text of a node
     });
+
+
+
+
 })

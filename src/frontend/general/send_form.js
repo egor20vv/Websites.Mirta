@@ -277,7 +277,7 @@ class ApplicationSender {
 
 		const _this = this
 		const formData = model.getFormData()
-
+ 
 		_this.start_load()
 
 		$.ajax({
@@ -302,7 +302,36 @@ class ApplicationSender {
 
 	redirect_to_result(isSuccess) {
 		// console.log(isSuccess)
-		window.location.href = `/result.php?isSuccess=${isSuccess}`
+		// window.location.href = `/result.php?isSuccess=${isSuccess}`
+
+		$resultModal = $('#resulttModal')
+		const resultIndex = isSuccess ? 0 : 1
+
+		$.ajax({
+            type: 'GET',
+            url: `/backend/api/get_result_data.php`,
+            success: function (response) {                
+                
+				resultData = JSON.parse(response)[resultIndex]
+
+                // open modal 
+				$resultModal.modal('show')
+
+				// set image
+				const $image = $('#resultImage')
+				$image.attr('src', resultData.img)
+
+				// set top text
+				const $header = $('#resultHeader')
+				$header.html(resultData.header)
+
+				// set description
+				const $subheader = $('#resultSubheader')
+				$subheader.html(resultData.desc)
+            }
+        })
+
+		
 	}
 
 	start_load() {
