@@ -222,6 +222,7 @@ button:hover {
 		--lh-h1: 56px;
 
 		--size-h2: 24px;
+		--lh-h2: 37px;
 
 		--size-h3: 20px;
 		--lh-h3: 32px;
@@ -406,7 +407,9 @@ button:hover {
 }
 
 .cases_section_background_image__wrapper img {
-	background-size: contain;
+	/* background-size: cover; */
+	object-fit: cover;
+	height: 100%;
 	width: 100%;
 }
 
@@ -421,13 +424,13 @@ button:hover {
 .cases_section_card_property__wrapper.last {
 	flex: content;
 }
-
+/* 
 @media (max-width: 1399px) {
 	.cases_section_background_image__wrapper img {
 		background-size: contain;
 		height: 100%;
 	}
-}
+} */
 
 @media (max-width: 992px) {
 	.cases_section_card_property__wrapper {
@@ -942,7 +945,7 @@ textarea:focus {
 #projectModal .modal-header {
     border-bottom-width: 0px;
 }
-#projectModal .modal-body {
+#projectModal .container {
     overflow-x: hidden;
 }
 
@@ -1039,5 +1042,13 @@ textarea:focus {
     }
     .project_modal_property__svg {
         height: 30px;
+    }
+}
+/*!*************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!../frontend/modal/result/result.css ***!
+  \*************************************************************************************/
+@media (max-width: 992px) {
+    #resultImage {
+        width: 150px!important;
     }
 }

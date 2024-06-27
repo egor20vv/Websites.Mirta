@@ -12,3 +12,4 @@ require_once 'sections/reviews_section.php';
 
 require_once 'modal/contact_modal.php';
 require_once 'modal/project_modal.php';
+require_once 'modal/result_modal.php';

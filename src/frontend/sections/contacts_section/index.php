@@ -18,7 +18,7 @@
                   <div class="contact_form_input__wrapper w-100">
 
                     <label class="white-text" for="<?= $value['id'] ?>"><?= $value['text'] ?>
-                      <span class="color-error text-error">*</span>
+                      <span class="color-error text-error"><?= $value['is_required'] ? "*": "" ?></span>
                     </label>
 
                     <div class="contact_form__input white-text">
