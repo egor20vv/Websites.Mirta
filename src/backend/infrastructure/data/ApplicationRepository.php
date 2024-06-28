@@ -36,8 +36,8 @@ class ApplicationRepository implements IRepository
         ];
 
         $context = stream_context_create($options);
-        // $result = file_get_contents($this->curl['url'], false, $context);
-        var_dump($options);
+        $result = file_get_contents($this->curl['url'], false, $context);
+        // var_dump($options);
 
         return true;
     }

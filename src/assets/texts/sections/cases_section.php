@@ -22,11 +22,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/1/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/1/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/1/exterior/2.webp",
                 "header",
@@ -117,7 +117,25 @@ $cases_data = [
                 "79%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Peninsula 2 (Dubai)",
+                '
+                    <p>Тип юнита: Studio</p>
+
+                    <p>Цена покупки: <b>727,000 аед</b> (199000 $) </p>
+
+                    <p>Сколько оплатили своих денег:   <b>30%</b>,  218,000 аед (59750 $) </p>
+
+                    <p>Через сколько месяцев перепродали:   <b>12мес</b> после покупки </p>
+
+                    <p>Цена перепродажи:   <b>900,000аед</b> (246600 $) </p>
+
+                    <p>Прибыль на вложенный капитал, %:   <b>173,000 аед</b> (47400 $), ROI:  <b>79%</b> </p>
+                ',
+                "/assets/images/projects/1/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -148,11 +166,11 @@ $cases_data = [
                 "header",
                 "description"
             ),
-            new AlbumItem(
-                "/assets/images/projects/2/exterior/2.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/2/exterior/2.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/2/exterior/3.webp",
                 "header",
@@ -239,7 +257,25 @@ $cases_data = [
                 "49%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект:   Peninsula 3 (Dubai) ",
+                '
+                    <p>Тип юнита:   <b>1 комната</b> </p>
+
+                    <p>Цена покупки:   <b>1,300,000 аед</b> (356000 $) </p>
+
+                    <p>Сколько оплатили своих денег:   <b>50%</b>,   650,000 аед (178000 $) </p>
+
+                    <p>Через сколько месяцев перепродали:   <b>20 мес</b> после покупки </p>
+
+                    <p>Цена перепродажи:   <b>1620000 аед</b> (423800 $) </p>
+
+                    <p>Прибыль на вложенный капитал, %:   <b>320,000 аед</b> (87670 $), 49% </p>
+                ',
+                "/assets/images/projects/2/exterior/2.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -265,11 +301,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/3/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/3/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/3/exterior/2.webp",
                 "header",
@@ -340,7 +376,25 @@ $cases_data = [
                 "46%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект:   AHAD (Dubai) ",
+                '
+                    <p>Тип юнита:   <b>1 комната</b> </p>
+
+                    <p>Цена покупки:   <b>1,530,000 аед</b> (419200 $) </p>
+
+                    <p>Сколько оплатили своих денег:   <b>50%</b>,    765,000 аед (209600 $) </p>
+
+                    <p>Через сколько месяцев перепродали:   <b>18 мес</b> после покупки </p>
+
+                    <p>Цена перепродажи:   <b>1,880,000 аед</b> (515000 $) </p>
+
+                    <p>Прибыль на вложенный капитал, %:   <b>350,000 аед</b> (95900 $), 46% </p>
+                ',
+                "/assets/images/projects/3/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -366,11 +420,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/4/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/4/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/4/exterior/2.webp",
                 "header",
@@ -456,7 +510,25 @@ $cases_data = [
                 "38,4%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект:   Madinat Jumeirah Living (Dubai)  ",
+                '
+                    <p>Тип юнита:   <b>2 комнаты</b> </p>
+
+                    <p>Цена покупки:   <b>2,690,000 аед</b> (737000 $) </p>
+
+                    <p>Сколько оплатили своих денег:   <b>30%</b>,  807,000 аед (221090 $) </p>
+
+                    <p>Через сколько мес. перепродали:   <b>6 мес</b> </p>
+
+                    <p>Цена перепродажи:   <b>3,000,000 аед</b> (822000 $) </p>
+
+                    <p>Прибыль на вложенный капитал, %:   <b>310,000 аед</b> (84932 $),  38.4% </p>
+                ',
+                "/assets/images/projects/4/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -482,11 +554,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/5/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/5/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/5/exterior/2.webp",
                 "header",
@@ -577,7 +649,25 @@ $cases_data = [
                 "76%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект:   Peninsula 3 (Dubai) ",
+                '
+                    <p>Тип юнита:   <b>Студия</b> </p>
+
+                    <p>Цена покупки:   <b>651,600 аед</b> (178500 $) </p>
+
+                    <p>Сколько оплатили своих денег:   <b>30%</b>,    195,500 аед (53500 $) </p>
+
+                    <p>Через сколько мес. перепродали:   <b>18 мес</b> </p>
+
+                    <p>Цена перепродажи:   <b>800,000 аед</b> (219200 $) </p>
+
+                    <p>Прибыль на вложенный капитал, %:   <b>148,400 аед</b> (40700 $), 76% </p>
+                ',
+                "/assets/images/projects/5/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -603,11 +693,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/6/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/6/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/6/exterior/2.webp",
                 "header",
@@ -673,7 +763,25 @@ $cases_data = [
                 "19,2%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: AHAD (Dubai) ",
+                '
+                    <p>Тип юнита: <b>studio</b> </p>
+
+                    <p>Цена покупки: <b>750,000 аед</b> </p>
+
+                    <p>Сколько оплатили своих денег: <b>100%</b> </p>
+
+                    <p>Через сколько мес. сдали в аренду: сдали в долгосрочную аренду через <b>20 мес</b> после покупки, когда получили ключи </p>
+
+                    <p>Стоимость аренды: <b>144,000 аед</b> в год (39450 $) </p>
+
+                    <p>Годовая доходность от аренды, %:  <b>19.2%</b> </p>
+                ',
+                "/assets/images/projects/6/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -699,11 +807,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/7/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/7/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/7/exterior/2.webp",
                 "header",
@@ -764,7 +872,25 @@ $cases_data = [
                 "11%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Binghatti (Dubai) ",
+                '
+                    <p>Тип юнита: <b>Студия</b> </p>
+
+                    <p>Цена покупки: <b>865,800 аед</b> (237200 $) </p>
+
+                    <p>Сколько оплатили своих денег: <b>100%</b> </p>
+
+                    <p>Через сколько мес. сдали в аренду: через <b>17 месяцев</b> после покупки, когда получили ключи </p>
+
+                    <p>Стоимость аренды: <b>96000 аед</b> в год (26300 $) </p>
+
+                    <p>Годовая доходность от аренды, %:  <b>11%</b> </p>
+                ',
+                "/assets/images/projects/7/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -938,11 +1064,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/9/interior/2.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/9/interior/2.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/9/interior/4.webp",
                 "header",
@@ -1001,7 +1127,27 @@ $cases_data = [
                 "Семья с 3 детьми покупала квартиру для себя. Получение ключей через 6 месяцев + оплата оставшихся 50%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Keningston Waters (Dubai) ",
+                '
+                    <p>Тип юнита: <b>3 комнаты</b> </p>
+
+                    <p>Цена покупки: <b>2,440,000 aed (668500 $)</b> </p>
+
+                    <p>Сколько оплатили своих денег на текущий момент: <b>50%</b> </p>
+
+                    <p>Сколько прошло с момента покупки: <b>24 мес</b> </p>
+
+                    <p>Через сколько мес. рост: Семья с 3 детьми покупала квартиру для себя, с целью переехать в страну. Получение ключей через 6 мес + оплата оставшихся 50% </p>
+
+                    <p>Текущая рыночная цена: <b>3,350,000 аед</b> (917800 $) </p>
+
+                    <p>Прирост стоимости объекта, %:  <b>910,000  aed</b> (249300 $), 37.3% </p>
+                ',
+                "/assets/images/projects/9/interior/2.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -1087,7 +1233,25 @@ $cases_data = [
                 "58%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Central Bay 1 (Ras Al Khaima) ",
+                '
+                    <p>Тип юнита: <b>1 комната</b> </p>
+
+                    <p>Цена покупки: <b>981,000 aed</b> (268767 $) </p>
+
+                    <p>Сколько оплатили своих денег: <b>40%</b> </p>
+
+                    <p>Сколько прошло с момента покупки: <b>18 мес</b> </p>
+
+                    <p>Текущая рыночная цена: <b>1,550,000 аед</b> (424700 $) </p>
+
+                    <p>Прирост стоимости объекта, %:  <b>569,000 аед</b>, (156000 $) <b>58%</b> </p>
+                ',
+                "/assets/images/projects/10/exterior/3.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -1113,11 +1277,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/11/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/11/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/11/exterior/2.webp",
                 "header",
@@ -1183,7 +1347,25 @@ $cases_data = [
                 "50%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Binghatti (Dubai) ",
+                '
+                    <p>Тип юнита: <b>Студия </p>
+
+                    <p>Цена покупки: <b>865,800 аед</b> (237200 $) </p>
+
+                    <p>Сколько оплатили своих денег: <b>100%</b> </p>
+
+                    <p>Сколько прошло с момента покупки: <b>16 мес</b> </p>
+
+                    <p>Текущая рыночная цена: <b>1,300,000 аед</b> (356200 $) </p>
+
+                    <p>Прирост стоимости объекта, %:  <b>434,200 аед</b>, (119000 $) 50% </p>
+                ',
+                "/assets/images/projects/11/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -1209,11 +1391,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/12/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/12/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/12/exterior/2.webp",
                 "header",
@@ -1274,7 +1456,23 @@ $cases_data = [
                 "67 000 AED, (18 360 $), 10,3%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Mag Eye (Dubai) ",
+                '
+                    <p>Тип юнита: <b>Студия</b> с мебелью </p>
+
+                    <p>Цена покупки: <b>653000 аед</b> (178900 $) </p>
+
+                    <p>Сколько оплатили своих денег: <b>100%</b> </p>
+
+                    <p>Рыночная цена на момент покупки: <b>720000 аед</b> (356200 $) </p>
+
+                    <p>Дисконт от рыночной цены, %:  <b>67000 аед</b>, (18360 $)  10.3% </p>
+                ',
+                "/assets/images/projects/12/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,
@@ -1300,11 +1498,11 @@ $cases_data = [
             ),
         ],
         [
-            new AlbumItem(
-                "/assets/images/projects/13/exterior/1.webp",
-                "header",
-                "description"
-            ),
+            // new AlbumItem(
+            //     "/assets/images/projects/13/exterior/1.webp",
+            //     "header",
+            //     "description"
+            // ),
             new AlbumItem(
                 "/assets/images/projects/13/exterior/2.webp",
                 "header",
@@ -1370,7 +1568,23 @@ $cases_data = [
                 "188 000 AED, (51 500 $), 11,5%"
             ),
         ],
-        [],
+        [
+            new ContentItem(
+                "Проект: Seaside Hills Residence (Ajman) ",
+                '
+                    <p>Тип юнита: <b>1 комната</b> </p>
+
+                    <p>Цена покупки: <b>1,632,000 аед</b> (447100 $) </p>
+
+                    <p>Сколько оплатили своих денег: <b>10%</b>,  163,200 aed (44700 $) </p>
+
+                    <p>Рыночная цена на момент покупки: <b>1,820,000 аед</b> (498600 $)</p> 
+
+                    <p>Дисконт от рыночной цены, %:  <b>188,000 аед</b>, (51500 $)  11.5% </p>
+                ',
+                "/assets/images/projects/13/exterior/1.webp"
+            ),
+        ],
         new Review(
             "Григорий Константинович",
             true,

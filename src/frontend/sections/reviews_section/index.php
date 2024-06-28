@@ -44,7 +44,7 @@
         <div class="divider-content mb-3"></div>
 
         <div class="reviews_section_button__wrapper d-flex">
-          <button class="px-5 py-2" data-aos="fade-down-left"><?= $review_ref['button'] ?></button>
+          <a href="#footerSection" class="link_btn px-5 py-2" data-aos="fade-down-left"><?= $review_ref['button'] ?></a>
         </div>
       </div>
     </div>

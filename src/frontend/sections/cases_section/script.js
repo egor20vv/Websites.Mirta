@@ -133,6 +133,8 @@ $(document).ready(function () {
                 $row.addClass('text-end')
             }
 
+            // console.log(content.content[index].title)
+
             setImage($img, content.content[index].imageLink, content.content[index].title)
             setContent($title, content.content[index].title)
             setContent($body, content.content[index].body)
@@ -205,9 +207,12 @@ $(document).ready(function () {
     }
 
     function removeMultiplies(itemName, baseElementAffectLambda = null) {
+        // console.log($projectModal.find(itemName).parent().children().not('.d-none'))
+
+
         $projectModal.find(itemName).parent().children().not('.d-none').remove()
         $projectModal.find(itemName).removeClass('d-none')
-        if (isLightbox) {
+        if (baseElementAffectLambda) {
             baseElementAffectLambda($projectModal.find(itemName))
         }
     }

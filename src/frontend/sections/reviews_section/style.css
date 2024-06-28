@@ -58,6 +58,8 @@
 	justify-content: end;
 }
 
+
+
 @media (max-width: 400px) {
 	.reviews_section_button__wrapper {
 		justify-content: center;

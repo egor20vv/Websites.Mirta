@@ -142,7 +142,9 @@ section {
 	display: block;
 }
 
-button {
+button, .link_btn {
+	text-decoration: none;
+	cursor: pointer;;
 	border: 2px solid var(--color-border);
 	border-radius: 20px;
 	color: var(--color-2);
@@ -159,7 +161,7 @@ footer button {
 	background-color: var(--color-button-footer);
 }
 
-button:hover {
+button:hover, .link_btn:hover {
 	background-color: var(--color-button-hover);
 	color: var(--color-1);
 	box-shadow: -1px 7px 10px -4px rgba(0, 0, 0, 0.75);
@@ -338,6 +340,9 @@ button:hover {
     border: unset;
     background-color: unset;
     padding: 10px;
+    height: fit-content;
+    display: block;
+    width: fit-content;
 }
 .main_section_static__button:hover {
 	background-color: #8b8b8b70;
@@ -547,6 +552,8 @@ button:hover {
 .reviews_section_button__wrapper {
 	justify-content: end;
 }
+
+
 
 @media (max-width: 400px) {
 	.reviews_section_button__wrapper {

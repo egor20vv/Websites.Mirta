@@ -1,4 +1,4 @@
-<footer class="contacts_section section-space">
+<footer id="footerSection" class="contacts_section section-space">
 
   <div class="container">
 

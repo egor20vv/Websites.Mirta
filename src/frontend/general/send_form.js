@@ -285,6 +285,12 @@ class ApplicationSender {
 			url: '/backend/api/send_application.php',
 			data: formData,
 			success: function (response) {
+				// console.log(response)
+
+				// clear all fields from the form
+				_this.$form.find('input[type="text"], textarea').val('');
+				_this.$form.find('input[type="checkbox"]').prop('checked', false);
+
 				if (JSON.parse(response).success) {
 					_this.redirect_to_result(1)
 				} else {

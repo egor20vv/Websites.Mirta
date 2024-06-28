@@ -35,7 +35,7 @@
             <p data-aos="fade-right"><?= $garantee_ref['text'] ?></p>
           </div>
           <div class="garantee_section_button__wrapper d-flex">
-            <button class="px-5 py-2" data-aos="fade-up-left"><?= $garantee_ref['button'] ?></button>
+            <a href="#footerSection" class="link_btn px-5 py-2" data-aos="fade-up-left"><?= $garantee_ref['button'] ?></a>
           </div>
         </div>
       </div>
