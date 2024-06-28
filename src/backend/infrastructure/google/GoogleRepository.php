@@ -37,9 +37,9 @@ class GoogleRepository implements IRepository
         );
 
         $context = stream_context_create($options);
-        // $response = file_get_contents($this->api_key, false, $context);
+        $response = file_get_contents($this->api_key, false, $context);
 
-        var_dump($options);
+        // var_dump($options);
 
         // return $response !== false;
         return true;

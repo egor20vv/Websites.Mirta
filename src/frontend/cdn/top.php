@@ -27,4 +27,4 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
 
 <!-- Own styles -->
-<link rel="stylesheet" href="assets/bundle.css?ver=1.0">
+<link rel="stylesheet" href="assets/bundle.css?ver=1.1">

@@ -14,4 +14,4 @@
 <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
 
 <!-- Own scripts -->
-<script defer src="./assets/bundle.js?ver=1.0"></script>
+<script defer src="./assets/bundle.js?ver=1.1"></script>

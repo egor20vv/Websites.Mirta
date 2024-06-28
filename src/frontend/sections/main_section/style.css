@@ -84,6 +84,9 @@
     border: unset;
     background-color: unset;
     padding: 10px;
+    height: fit-content;
+    display: block;
+    width: fit-content;
 }
 .main_section_static__button:hover {
 	background-color: #8b8b8b70;

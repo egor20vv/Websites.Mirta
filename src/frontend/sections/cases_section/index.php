@@ -1,4 +1,4 @@
-<section class="cases_section section-space">
+<section id="casesSection" class="cases_section section-space">
 
   <div class="container">
     <div class="row">
